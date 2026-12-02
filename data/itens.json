@@ -4424,6 +4424,43 @@
     "nota_curador": ""
   },
   {
+    "id": "pietromiotti.com",
+    "tipo": "caso_de_uso",
+    "nome": "My AI agents found an unmapped Maya site?",
+    "resumo": "Relato de uso de agentes de IA para analisar dados geoespaciais e identificar um possivel sitio maia nao mapeado. Destina-se a pesquisadores em arqueologia e entusiastas de IA aplicada a ciencia. Licenciamento ou cobranca nao informada.",
+    "url": "https://pietromiotti.com/latest/maya-site",
+    "dominio": "pietromiotti.com",
+    "industrias": [
+      "Ciencia e Pesquisa",
+      "Setor Publico e Governo"
+    ],
+    "funcoes": [
+      "Pesquisa e P&D",
+      "Dados e Analytics"
+    ],
+    "modalidades": [
+      "Agentes Autonomos",
+      "Visao Computacional",
+      "Texto e LLM"
+    ],
+    "implementacao": "Open Source",
+    "maturidade": "Experimental",
+    "fonte": "hackernews",
+    "fonte_url": "https://news.ycombinator.com/item?id=50452455",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.45,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "pontos_hn": 1036,
+      "comentarios_hn": 393,
+      "data_hn": "2026-11-11"
+    },
+    "status": "ativo",
+    "nota_curador": "confianca baixa -- confira antes de aceitar"
+  },
+  {
     "id": "pulseos.finance",
     "tipo": "ferramenta",
     "nome": "Pulse Local, a Mac budgeting app whose AI models run on your machine",
