@@ -244,5 +244,41 @@
     "nome": "Anthropic assigned highest junk credit rating in June",
     "motivo": "Materia jornalistica sobre credito, nao e ferramenta de IA.",
     "data": "2026-11-01"
+  },
+  {
+    "id": "cbsnews.com",
+    "nome": "United Airlines bans AI agents from booking flights on behalf of travelers",
+    "motivo": "Noticia sobre politica corporativa, nao e aplicacao de IA catalogavel.",
+    "data": "2026-12-02"
+  },
+  {
+    "id": "signal.org",
+    "nome": "Restricting AI agents in mobile operating systems platforms from capturing data",
+    "motivo": "Post institucional sobre privacidade, nao e ferramenta ou caso de uso de IA.",
+    "data": "2026-12-02"
+  },
+  {
+    "id": "techstackups.com",
+    "nome": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+    "motivo": "Artigo noticioso/opiniao sobre produtos do Google, sem aplicacao catalogavel.",
+    "data": "2026-12-02"
+  },
+  {
+    "id": "complexdiscovery.com",
+    "nome": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+    "motivo": "Artigo de divulgacao sobre estudo academico, nao e ferramenta nem caso de uso documentado de implantacao.",
+    "data": "2026-12-02"
+  },
+  {
+    "id": "businesswire.com",
+    "nome": "\"Anthropic Is Not a Safe AI Company\"",
+    "motivo": "Press release/posicionamento publico sobre seguranca em IA, nao e aplicacao catalogavel.",
+    "data": "2026-12-02"
+  },
+  {
+    "id": "thedataexchange.media",
+    "nome": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
+    "motivo": "Entrevista/podcast de opiniao, nao e uma ferramenta ou projeto catalogavel.",
+    "data": "2026-12-02"
   }
 ]

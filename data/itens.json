@@ -105,6 +105,42 @@
     "nota_curador": ""
   },
   {
+    "id": "europeanbusinessmagazine.com",
+    "tipo": "caso_de_uso",
+    "nome": "AI agents ask better questions than KPMG accountants in audit trial",
+    "resumo": "Experimento em que agentes de IA formularam perguntas de auditoria comparadas as de contadores da KPMG. Voltado a firmas de auditoria e areas de controladoria. Cobranca nao informada.",
+    "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
+    "dominio": "europeanbusinessmagazine.com",
+    "industrias": [
+      "Financas",
+      "Juridico"
+    ],
+    "funcoes": [
+      "Financeiro e Contabil",
+      "Juridico e Compliance"
+    ],
+    "modalidades": [
+      "Agentes Autonomos",
+      "Texto e LLM"
+    ],
+    "implementacao": "Servico ou Consultoria",
+    "maturidade": "Experimental",
+    "fonte": "hackernews",
+    "fonte_url": "https://news.ycombinator.com/item?id=50547777",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.5,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "pontos_hn": 503,
+      "comentarios_hn": 268,
+      "data_hn": "2026-11-18"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
     "id": "github.com/0xplaygrounds/rig",
     "tipo": "projeto_oss",
     "nome": "rig",
@@ -200,12 +236,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.55,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 294540,
-      "forks": 43604,
-      "ultimo_push": "2026-10-30"
+      "estrelas": 314731,
+      "forks": 46162,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -237,12 +273,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 32977,
-      "forks": 2987,
-      "ultimo_push": "2026-10-29"
+      "estrelas": 36691,
+      "forks": 3384,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -273,12 +309,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 15224,
-      "forks": 1769,
-      "ultimo_push": "2026-10-15"
+      "estrelas": 15302,
+      "forks": 1773,
+      "ultimo_push": "2026-11-30"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -311,12 +347,48 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.6,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 32001,
-      "forks": 6036,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 37316,
+      "forks": 7147,
+      "ultimo_push": "2026-12-01"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
+    "id": "github.com/anomalyco/hex",
+    "tipo": "projeto_oss",
+    "nome": "hex",
+    "resumo": "Aplicativo de ditado por voz local e offline para Mac, Windows e Linux, com transcricao de reunioes via Whisper/Parakeet. Para quem quer transcricao privada no proprio dispositivo. Open source; cobranca nao informada.",
+    "url": "https://github.com/anomalyco/hex",
+    "dominio": "github.com",
+    "industrias": [
+      "Transversal",
+      "Tecnologia e Software"
+    ],
+    "funcoes": [
+      "Produtividade Pessoal",
+      "Operacoes e Processos"
+    ],
+    "modalidades": [
+      "Audio e Voz",
+      "Texto e LLM"
+    ],
+    "implementacao": "Open Source",
+    "maturidade": "Em Crescimento",
+    "fonte": "github",
+    "fonte_url": "https://github.com/anomalyco/hex",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.8,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "estrelas": 9383,
+      "forks": 664,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -347,12 +419,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 9778,
-      "forks": 2452,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 9849,
+      "forks": 2479,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -383,12 +455,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 12093,
-      "forks": 1256,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 12515,
+      "forks": 1353,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -420,12 +492,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 8930,
-      "forks": 1052,
-      "ultimo_push": "2026-10-29"
+      "estrelas": 8957,
+      "forks": 1074,
+      "ultimo_push": "2026-11-17"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -453,12 +525,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 12575,
-      "forks": 848,
-      "ultimo_push": "2026-10-26"
+      "estrelas": 12620,
+      "forks": 852,
+      "ultimo_push": "2026-11-23"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -490,12 +562,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 62486,
-      "forks": 12900,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 64292,
+      "forks": 13728,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -563,12 +635,12 @@
     "classificado_por": "semente-manual",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-02",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 4,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 5,
     "sinais": {
-      "estrelas": 119743,
-      "forks": 13340,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 122527,
+      "forks": 13716,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": "Item semente, classificado à mão."
@@ -674,12 +746,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 23085,
-      "forks": 1917,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 23539,
+      "forks": 1998,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -711,12 +783,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 30861,
-      "forks": 4914,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 31396,
+      "forks": 5005,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -747,12 +819,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 12099,
-      "forks": 1992,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 12503,
+      "forks": 2070,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -783,12 +855,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.55,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 268141,
-      "forks": 32529,
-      "ultimo_push": "2026-10-30"
+      "estrelas": 289871,
+      "forks": 36312,
+      "ultimo_push": "2026-11-28"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -819,12 +891,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 10001,
-      "forks": 2444,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 10030,
+      "forks": 2450,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -854,12 +926,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.6,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 150836,
-      "forks": 9918,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 158601,
+      "forks": 10361,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -891,12 +963,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 197581,
-      "forks": 10438,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 214739,
+      "forks": 11444,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -938,6 +1010,41 @@
     "nota_curador": ""
   },
   {
+    "id": "github.com/garrytan/gstack",
+    "tipo": "projeto_oss",
+    "nome": "gstack",
+    "resumo": "Ferramenta que adiciona revisao, QA, protecao contra comandos destrutivos e PRs com evidencias para codigo escrito por agentes. Destinada a times de engenharia que usam Claude Code, Codex e outros agentes. Open source; cobranca nao informada.",
+    "url": "https://github.com/garrytan/gstack",
+    "dominio": "github.com",
+    "industrias": [
+      "Tecnologia e Software"
+    ],
+    "funcoes": [
+      "Engenharia e Codigo",
+      "Seguranca e Risco"
+    ],
+    "modalidades": [
+      "Agentes Autonomos",
+      "Texto e LLM"
+    ],
+    "implementacao": "Open Source",
+    "maturidade": "Experimental",
+    "fonte": "github",
+    "fonte_url": "https://github.com/garrytan/gstack",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.7,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "estrelas": 143211,
+      "forks": 21115,
+      "ultimo_push": "2026-12-02"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
     "id": "github.com/ggml-org/whisper.cpp",
     "tipo": "projeto_oss",
     "nome": "whisper.cpp",
@@ -963,12 +1070,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 54842,
-      "forks": 6263,
-      "ultimo_push": "2026-10-30"
+      "estrelas": 55766,
+      "forks": 6380,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1000,12 +1107,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 37501,
-      "forks": 6210,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 37982,
+      "forks": 6256,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1037,12 +1144,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 108650,
-      "forks": 14910,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 109507,
+      "forks": 15064,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1073,12 +1180,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 140372,
-      "forks": 13405,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 155992,
+      "forks": 15004,
+      "ultimo_push": "2026-11-30"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1111,12 +1218,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 137102,
-      "forks": 21875,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 147169,
+      "forks": 23752,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1149,12 +1256,49 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.75,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 78524,
-      "forks": 6127,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 81301,
+      "forks": 6402,
+      "ultimo_push": "2026-12-02"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
+    "id": "github.com/hkuds/deeptutor",
+    "tipo": "projeto_oss",
+    "nome": "DeepTutor",
+    "resumo": "Sistema multiagente de tutoria personalizada e continua com RAG e aprendizado interativo. Voltado a estudantes e instituicoes de ensino. Open source; cobranca nao informada.",
+    "url": "https://github.com/HKUDS/DeepTutor",
+    "dominio": "github.com",
+    "industrias": [
+      "Educacao",
+      "Tecnologia e Software"
+    ],
+    "funcoes": [
+      "Educacao e Treinamento",
+      "Pesquisa e P&D"
+    ],
+    "modalidades": [
+      "Agentes Autonomos",
+      "RAG e Busca Semantica",
+      "Texto e LLM"
+    ],
+    "implementacao": "Open Source",
+    "maturidade": "Em Crescimento",
+    "fonte": "github",
+    "fonte_url": "https://github.com/HKUDS/DeepTutor",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.7,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "estrelas": 64981,
+      "forks": 7830,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1225,12 +1369,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.95,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 168414,
-      "forks": 35075,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 169499,
+      "forks": 35366,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1262,12 +1406,49 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 28598,
-      "forks": 3777,
-      "ultimo_push": "2026-10-30"
+      "estrelas": 28806,
+      "forks": 3808,
+      "ultimo_push": "2026-12-02"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
+    "id": "github.com/hypit-ai/hypit",
+    "tipo": "projeto_oss",
+    "nome": "hypit",
+    "resumo": "Plataforma com agentes de IA que clona videos virais trocando rosto, falas e B-roll e gera centenas de variantes. Voltada a criadores de conteudo e equipes de marketing. Open source; cobranca nao informada.",
+    "url": "https://github.com/hypit-ai/hypit",
+    "dominio": "github.com",
+    "industrias": [
+      "Midia e Entretenimento",
+      "Varejo e E-commerce"
+    ],
+    "funcoes": [
+      "Marketing e Conteudo",
+      "Design e Criacao"
+    ],
+    "modalidades": [
+      "Geracao de Video",
+      "Agentes Autonomos",
+      "Multimodal"
+    ],
+    "implementacao": "Open Source",
+    "maturidade": "Experimental",
+    "fonte": "github",
+    "fonte_url": "https://github.com/hypit-ai/hypit",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.65,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "estrelas": 32065,
+      "forks": 3798,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1300,12 +1481,12 @@
     "classificado_por": "semente-manual",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-02",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 4,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 5,
     "sinais": {
-      "estrelas": 93291,
-      "forks": 11200,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 95032,
+      "forks": 11463,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": "Item semente, classificado à mão."
@@ -1335,12 +1516,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.6,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 30810,
-      "forks": 3026,
-      "ultimo_push": "2026-10-26"
+      "estrelas": 31547,
+      "forks": 3089,
+      "ultimo_push": "2026-11-07"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1384,6 +1565,42 @@
     "nota_curador": ""
   },
   {
+    "id": "github.com/juliusbrussee/caveman",
+    "tipo": "projeto_oss",
+    "nome": "caveman",
+    "resumo": "Proxy local e skill que comprime prompts e saidas de ferramentas para reduzir consumo de tokens em agentes de codigo. Voltado a desenvolvedores que usam Claude Code e agentes similares. Projeto open source; cobranca nao informada.",
+    "url": "https://github.com/JuliusBrussee/caveman",
+    "dominio": "github.com",
+    "industrias": [
+      "Tecnologia e Software",
+      "Transversal"
+    ],
+    "funcoes": [
+      "Engenharia e Codigo",
+      "Produtividade Pessoal"
+    ],
+    "modalidades": [
+      "Texto e LLM",
+      "Agentes Autonomos"
+    ],
+    "implementacao": "Open Source",
+    "maturidade": "Experimental",
+    "fonte": "github",
+    "fonte_url": "https://github.com/JuliusBrussee/caveman",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.65,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "estrelas": 124282,
+      "forks": 7284,
+      "ultimo_push": "2026-12-01"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
     "id": "github.com/langchain-ai/langchain",
     "tipo": "projeto_oss",
     "nome": "LangChain",
@@ -1409,12 +1626,12 @@
     "classificado_por": "semente-manual",
     "confianca": 0.95,
     "primeira_aparicao": "2026-09-02",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 4,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 5,
     "sinais": {
-      "estrelas": 148820,
-      "forks": 25013,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 150265,
+      "forks": 25221,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": "Item semente, classificado à mão."
@@ -1446,12 +1663,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 44269,
-      "forks": 7619,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 45685,
+      "forks": 7916,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1479,12 +1696,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 156221,
-      "forks": 10303,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 157059,
+      "forks": 10478,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1512,12 +1729,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 36833,
-      "forks": 4138,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 38093,
+      "forks": 4361,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1550,12 +1767,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 160156,
-      "forks": 25325,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 162269,
+      "forks": 25628,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1587,12 +1804,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 17626,
-      "forks": 1477,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 17748,
+      "forks": 1493,
+      "ultimo_push": "2026-11-30"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1622,12 +1839,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.6,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
-      "estrelas": 107517,
-      "forks": 7267,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 124279,
+      "forks": 8411,
+      "ultimo_push": "2026-11-26"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1659,12 +1876,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
-      "estrelas": 21986,
-      "forks": 594,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 24788,
+      "forks": 722,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1693,12 +1910,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.65,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 18134,
-      "forks": 1431,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 18843,
+      "forks": 1550,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1728,12 +1945,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 40221,
-      "forks": 4554,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 42965,
+      "forks": 4822,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1763,12 +1980,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 25554,
-      "forks": 3496,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 25600,
+      "forks": 3487,
+      "ultimo_push": "2026-11-25"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1797,12 +2014,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 41476,
-      "forks": 4253,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 43771,
+      "forks": 4542,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1833,12 +2050,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.87,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 24992,
-      "forks": 2515,
-      "ultimo_push": "2026-10-22"
+      "estrelas": 26379,
+      "forks": 2681,
+      "ultimo_push": "2026-11-21"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1868,12 +2085,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.75,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 24189,
-      "forks": 2911,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 24889,
+      "forks": 2992,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1904,12 +2121,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
-      "estrelas": 9880,
-      "forks": 1631,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 11005,
+      "forks": 1826,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -1940,12 +2157,12 @@
     "classificado_por": "semente-manual",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-02",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 4,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 5,
     "sinais": {
-      "estrelas": 68225,
-      "forks": 8094,
-      "ultimo_push": "2026-10-30"
+      "estrelas": 69911,
+      "forks": 8334,
+      "ultimo_push": "2026-11-27"
     },
     "status": "ativo",
     "nota_curador": "Item semente, classificado à mão."
@@ -1977,10 +2194,10 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 22237,
+      "estrelas": 22253,
       "forks": 2700,
       "ultimo_push": "2026-09-21"
     },
@@ -2015,12 +2232,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 67814,
-      "forks": 7643,
-      "ultimo_push": "2026-10-30"
+      "estrelas": 68843,
+      "forks": 7799,
+      "ultimo_push": "2026-11-24"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2052,12 +2269,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 28617,
-      "forks": 6561,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 29050,
+      "forks": 6688,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2090,12 +2307,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 20900,
-      "forks": 2102,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 21195,
+      "forks": 2157,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2126,12 +2343,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 16007,
-      "forks": 1777,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 16207,
+      "forks": 1845,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2208,6 +2425,42 @@
     "nota_curador": ""
   },
   {
+    "id": "github.com/neywa-labs/mlx-audio",
+    "tipo": "projeto_oss",
+    "nome": "mlx-audio",
+    "resumo": "Biblioteca de TTS, STT e speech-to-speech construida sobre o framework MLX da Apple. Para desenvolvedores que processam audio localmente em Apple Silicon. Open source; cobranca nao informada.",
+    "url": "https://github.com/Neywa-Labs/mlx-audio",
+    "dominio": "github.com",
+    "industrias": [
+      "Tecnologia e Software",
+      "Midia e Entretenimento"
+    ],
+    "funcoes": [
+      "Engenharia e Codigo",
+      "Pesquisa e P&D"
+    ],
+    "modalidades": [
+      "Audio e Voz",
+      "Multimodal"
+    ],
+    "implementacao": "Open Source",
+    "maturidade": "Em Crescimento",
+    "fonte": "github",
+    "fonte_url": "https://github.com/Neywa-Labs/mlx-audio",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.8,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "estrelas": 8366,
+      "forks": 813,
+      "ultimo_push": "2026-11-30"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
     "id": "github.com/nocobase/nocobase",
     "tipo": "ferramenta",
     "nome": "nocobase",
@@ -2233,12 +2486,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.75,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 24804,
-      "forks": 2944,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 25094,
+      "forks": 2962,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2269,12 +2522,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.5,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 259398,
-      "forks": 57061,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 267597,
+      "forks": 60917,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2306,11 +2559,11 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.6,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
       "pontos_hn": 508,
-      "comentarios_hn": 218,
+      "comentarios_hn": 217,
       "data_hn": "2026-10-22"
     },
     "status": "ativo",
@@ -2342,12 +2595,12 @@
     "classificado_por": "semente-manual",
     "confianca": 0.95,
     "primeira_aparicao": "2026-09-02",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 4,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 5,
     "sinais": {
-      "estrelas": 185550,
-      "forks": 18831,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 188793,
+      "forks": 19329,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": "Item semente, classificado à mão."
@@ -2378,12 +2631,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 157460,
-      "forks": 22895,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 160018,
+      "forks": 23214,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2451,12 +2704,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 91402,
-      "forks": 57077,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 91805,
+      "forks": 57139,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2490,12 +2743,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 11100,
-      "forks": 3508,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 13511,
+      "forks": 4029,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2526,11 +2779,11 @@
     "classificado_por": "semente-manual",
     "confianca": 0.9,
     "primeira_aparicao": "2026-09-02",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 4,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 5,
     "sinais": {
-      "estrelas": 92065,
-      "forks": 11602,
+      "estrelas": 93597,
+      "forks": 11733,
       "ultimo_push": "2026-09-16"
     },
     "status": "ativo",
@@ -2562,11 +2815,11 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 12701,
-      "forks": 1953,
+      "estrelas": 12710,
+      "forks": 1954,
       "ultimo_push": "2026-08-12"
     },
     "status": "ativo",
@@ -2599,12 +2852,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
-      "estrelas": 109763,
-      "forks": 18195,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 118779,
+      "forks": 19780,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2673,12 +2926,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
-      "estrelas": 58737,
-      "forks": 1542,
-      "ultimo_push": "2026-10-16"
+      "estrelas": 58651,
+      "forks": 1538,
+      "ultimo_push": "2026-11-10"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2707,12 +2960,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-09-04",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
-      "estrelas": 12901,
-      "forks": 1283,
-      "ultimo_push": "2026-05-25"
+      "estrelas": 13473,
+      "forks": 1415,
+      "ultimo_push": "2026-11-20"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2743,12 +2996,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.88,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 26691,
-      "forks": 2627,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 27913,
+      "forks": 2903,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2780,12 +3033,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 11198,
-      "forks": 1158,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 11320,
+      "forks": 1172,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2816,12 +3069,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 9662,
-      "forks": 844,
-      "ultimo_push": "2026-09-30"
+      "estrelas": 9854,
+      "forks": 857,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2854,12 +3107,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 11675,
-      "forks": 889,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 11899,
+      "forks": 917,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2889,12 +3142,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 51448,
-      "forks": 4903,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 51774,
+      "forks": 4973,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2930,6 +3183,44 @@
       "pontos_hn": 331,
       "comentarios_hn": 155,
       "data_hn": "2026-10-10"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
+    "id": "github.com/rocketride-org/rocketride-server",
+    "tipo": "projeto_oss",
+    "nome": "rocketride-server",
+    "resumo": "Runtime e meta-harness para construir, testar e publicar agentes duraveis em producao, com suporte a MCP, RAG e observabilidade. Voltado a equipes de engenharia e LLMOps em ambientes corporativos. Open source e self-hosted; cobranca nao informada.",
+    "url": "https://github.com/rocketride-org/rocketride-server",
+    "dominio": "github.com",
+    "industrias": [
+      "Tecnologia e Software",
+      "Transversal"
+    ],
+    "funcoes": [
+      "Engenharia e Codigo",
+      "Operacoes e Processos",
+      "Dados e Analytics"
+    ],
+    "modalidades": [
+      "Agentes Autonomos",
+      "Texto e LLM",
+      "RAG e Busca Semantica"
+    ],
+    "implementacao": "Infraestrutura e Plataforma",
+    "maturidade": "Experimental",
+    "fonte": "github",
+    "fonte_url": "https://github.com/rocketride-org/rocketride-server",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.6,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "estrelas": 19948,
+      "forks": 8623,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -2998,12 +3289,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 10333,
-      "forks": 405,
-      "ultimo_push": "2026-10-29"
+      "estrelas": 10360,
+      "forks": 423,
+      "ultimo_push": "2026-11-10"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3070,12 +3361,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 22199,
-      "forks": 2266,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 22629,
+      "forks": 2326,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3106,12 +3397,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 187854,
-      "forks": 45903,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 188251,
+      "forks": 45810,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3142,12 +3433,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 11916,
-      "forks": 1753,
-      "ultimo_push": "2026-10-14"
+      "estrelas": 11959,
+      "forks": 1768,
+      "ultimo_push": "2026-11-25"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3178,12 +3469,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 112222,
-      "forks": 7100,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 150088,
+      "forks": 9631,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3216,12 +3507,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.5,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 10815,
-      "forks": 975,
-      "ultimo_push": "2026-10-30"
+      "estrelas": 11274,
+      "forks": 1024,
+      "ultimo_push": "2026-11-28"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3251,12 +3542,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.88,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 26367,
-      "forks": 2193,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 27170,
+      "forks": 2335,
+      "ultimo_push": "2026-11-25"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3290,12 +3581,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 119374,
-      "forks": 22842,
-      "ultimo_push": "2026-10-27"
+      "estrelas": 124354,
+      "forks": 23780,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3328,12 +3619,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 36172,
-      "forks": 4921,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 38626,
+      "forks": 5453,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3365,12 +3656,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 108741,
-      "forks": 9533,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 121244,
+      "forks": 10558,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3401,12 +3692,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.65,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
-      "estrelas": 92314,
-      "forks": 6297,
-      "ultimo_push": "2026-10-31"
+      "estrelas": 102249,
+      "forks": 6995,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3473,12 +3764,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 63016,
-      "forks": 11953,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 63910,
+      "forks": 12064,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3508,12 +3799,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.88,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 58248,
-      "forks": 17445,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 58341,
+      "forks": 17437,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3546,12 +3837,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 86700,
-      "forks": 9034,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 88348,
+      "forks": 9227,
+      "ultimo_push": "2026-11-30"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3582,12 +3873,48 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.7,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
+    "sinais": {
+      "estrelas": 21419,
+      "forks": 3423,
+      "ultimo_push": "2026-12-01"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
+    "id": "github.com/vibrantlabsai/ragas",
+    "tipo": "projeto_oss",
+    "nome": "ragas",
+    "resumo": "Framework de avaliacao de aplicacoes baseadas em LLM e pipelines RAG com metricas automatizadas. Para desenvolvedores e times de LLMOps. Open source; cobranca nao informada.",
+    "url": "https://github.com/vibrantlabsai/ragas",
+    "dominio": "github.com",
+    "industrias": [
+      "Tecnologia e Software"
+    ],
+    "funcoes": [
+      "Dados e Analytics",
+      "Engenharia e Codigo",
+      "Pesquisa e P&D"
+    ],
+    "modalidades": [
+      "Texto e LLM",
+      "RAG e Busca Semantica"
+    ],
+    "implementacao": "Open Source",
+    "maturidade": "Consolidado",
+    "fonte": "github",
+    "fonte_url": "https://github.com/vibrantlabsai/ragas",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.75,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
     "mencoes": 1,
     "sinais": {
-      "estrelas": 15664,
-      "forks": 2762,
-      "ultimo_push": "2026-10-10"
+      "estrelas": 16494,
+      "forks": 1882,
+      "ultimo_push": "2026-11-14"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3617,12 +3944,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.6,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 18425,
-      "forks": 1509,
-      "ultimo_push": "2026-11-01"
+      "estrelas": 20284,
+      "forks": 1609,
+      "ultimo_push": "2026-12-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3655,12 +3982,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.85,
     "primeira_aparicao": "2026-10-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 2,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 3,
     "sinais": {
-      "estrelas": 9349,
-      "forks": 940,
-      "ultimo_push": "2026-10-28"
+      "estrelas": 9422,
+      "forks": 945,
+      "ultimo_push": "2026-11-03"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3762,12 +4089,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.9,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 10071,
-      "forks": 1519,
-      "ultimo_push": "2026-10-28"
+      "estrelas": 10113,
+      "forks": 1524,
+      "ultimo_push": "2026-11-22"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3834,12 +4161,12 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.8,
     "primeira_aparicao": "2026-09-04",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 3,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 4,
     "sinais": {
-      "estrelas": 57625,
-      "forks": 7619,
-      "ultimo_push": "2026-10-29"
+      "estrelas": 57671,
+      "forks": 7630,
+      "ultimo_push": "2026-12-01"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -3876,6 +4203,43 @@
     "nota_curador": "Item semente, classificado à mão."
   },
   {
+    "id": "hippomaps.ch",
+    "tipo": "ferramenta",
+    "nome": "Fast deterministic natural language search for OpenStreetMap data",
+    "resumo": "Busca em linguagem natural, deterministica e rapida, sobre dados do OpenStreetMap, permitindo consultas geoespaciais como \"cafes a 100 m do lago\". Voltada a usuarios de mapas, desenvolvedores e entusiastas de dados geograficos. Cobranca nao informada; aparentemente uso gratuito via web.",
+    "url": "https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935",
+    "dominio": "hippomaps.ch",
+    "industrias": [
+      "Transversal",
+      "Tecnologia e Software",
+      "Turismo e Hospitalidade"
+    ],
+    "funcoes": [
+      "Dados e Analytics",
+      "Produtividade Pessoal"
+    ],
+    "modalidades": [
+      "RAG e Busca Semantica",
+      "Texto e LLM"
+    ],
+    "implementacao": "SaaS Pronto",
+    "maturidade": "Experimental",
+    "fonte": "hackernews",
+    "fonte_url": "https://news.ycombinator.com/item?id=50561199",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.6,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 1,
+    "sinais": {
+      "pontos_hn": 143,
+      "comentarios_hn": 52,
+      "data_hn": "2026-11-19"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
     "id": "labs.ycombinator.com",
     "tipo": "caso_de_uso",
     "nome": "We ran AI agent swarms in Minecraft and Mindustry",
@@ -3901,12 +4265,49 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.5,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
+    "sinais": {
+      "pontos_hn": 425,
+      "comentarios_hn": 176,
+      "data_hn": "2026-10-29"
+    },
+    "status": "ativo",
+    "nota_curador": ""
+  },
+  {
+    "id": "momentic.ai",
+    "tipo": "ferramenta",
+    "nome": "Momentic (YC W24)",
+    "resumo": "Momentic usa agentes de IA que navegam pelo seu aplicativo para encontrar bugs e automatizar testes end-to-end. Destina-se a times de engenharia e QA de produtos de software. Cobranca nao informada.",
+    "url": "https://momentic.ai/",
+    "dominio": "momentic.ai",
+    "industrias": [
+      "Tecnologia e Software",
+      "Transversal"
+    ],
+    "funcoes": [
+      "Engenharia e Codigo",
+      "Operacoes e Processos"
+    ],
+    "modalidades": [
+      "Agentes Autonomos",
+      "Texto e LLM",
+      "Visao Computacional"
+    ],
+    "implementacao": "SaaS Pronto",
+    "maturidade": "Em Crescimento",
+    "fonte": "hackernews",
+    "fonte_url": "https://news.ycombinator.com/item?id=50339913",
+    "classificado_por": "claude-opus-5",
+    "confianca": 0.8,
+    "primeira_aparicao": "2026-12-02",
+    "ultima_verificacao": "2026-12-02",
     "mencoes": 1,
     "sinais": {
-      "pontos_hn": 414,
-      "comentarios_hn": 169,
-      "data_hn": "2026-10-29"
+      "pontos_hn": 168,
+      "comentarios_hn": 136,
+      "data_hn": "2026-11-02"
     },
     "status": "ativo",
     "nota_curador": ""
@@ -4085,10 +4486,10 @@
     "classificado_por": "claude-opus-5",
     "confianca": 0.55,
     "primeira_aparicao": "2026-11-01",
-    "ultima_verificacao": "2026-11-01",
-    "mencoes": 1,
+    "ultima_verificacao": "2026-12-02",
+    "mencoes": 2,
     "sinais": {
-      "pontos_hn": 264,
+      "pontos_hn": 267,
       "comentarios_hn": 174,
       "data_hn": "2026-10-28"
     },
