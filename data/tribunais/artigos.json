@@ -1,51 +1,5 @@
 [
   {
-    "id": "doi.org/10.1007/s10506-019-09255-y",
-    "nome": "Using machine learning to predict decisions of the European Court of Human Rights",
-    "url": "https://doi.org/10.1007/s10506-019-09255-y",
-    "resumo": "Estudo usa processamento de linguagem natural para prever decisoes da Corte Europeia de Direitos Humanos, com acuracia media de 75%, caindo para 58-68% ao prever casos futuros. E referencia classica sobre limites da predicao judicial automatizada, util para debates sobre jurimetria no Brasil.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Uniao Europeia",
-      "Conselho da Europa"
-    ],
-    "orgaos": [
-      "Corte Internacional"
-    ],
-    "fases": [
-      "Julgamento",
-      "Recursos e Precedentes"
-    ],
-    "aplicacoes": [
-      "Jurimetria e Estatistica",
-      "Pesquisa de Jurisprudencia"
-    ],
-    "temas": [
-      "Transparencia e Explicabilidade",
-      "Produtividade e Eficiencia"
-    ],
-    "confianca": 0.85,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-09-04",
-    "sinais": {
-      "ano": 2019,
-      "citacoes": 431,
-      "acesso_aberto": true,
-      "doi": "10.1007/s10506-019-09255-y",
-      "autores": [
-        "Masha Medvedeva",
-        "Michel Vols",
-        "Martijn Wieling"
-      ],
-      "veiculo": "Artificial Intelligence and Law",
-      "velocidade": 61.6,
-      "aceleracao": 1.19,
-      "citacoes_ano_recente": 72
-    },
-    "tipo": "artigo"
-  },
-  {
     "id": "doi.org/10.1093/oso/9780198838364.001.0001",
     "nome": "Online Courts and the Future of Justice",
     "url": "https://doi.org/10.1093/oso/9780198838364.001.0001",
@@ -79,16 +33,16 @@
     "coletado_em": "2026-09-04",
     "sinais": {
       "ano": 2019,
-      "citacoes": 415,
+      "citacoes": 955,
       "acesso_aberto": false,
       "doi": "10.1093/oso/9780198838364.001.0001",
       "autores": [
         "Richard Susskind"
       ],
       "veiculo": "nao informado",
-      "velocidade": 59.3,
-      "aceleracao": 1.12,
-      "citacoes_ano_recente": 60
+      "velocidade": 136.4,
+      "aceleracao": 2.61,
+      "citacoes_ano_recente": 208
     },
     "tipo": "artigo"
   },
@@ -121,7 +75,7 @@
     "coletado_em": "2026-09-04",
     "sinais": {
       "ano": 2021,
-      "citacoes": 336,
+      "citacoes": 803,
       "acesso_aberto": false,
       "doi": "10.1016/j.clsr.2021.105567",
       "autores": [
@@ -130,9 +84,105 @@
         "Chris Russell"
       ],
       "veiculo": "Computer law & security review",
-      "velocidade": 67.2,
-      "aceleracao": 1.39,
-      "citacoes_ano_recente": 76
+      "velocidade": 133.8,
+      "aceleracao": 2.22,
+      "citacoes_ano_recente": 200
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.52202/075280-1915",
+    "nome": "LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+    "url": "https://doi.org/10.52202/075280-1915",
+    "resumo": "Artigo apresenta o LegalBench, benchmark colaborativo para medir raciocinio juridico de grandes modelos de linguagem. E referencia para avaliar, com metodo, o desempenho de LLMs usados em tarefas juridicas no Judiciario.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Estados Unidos",
+      "Global"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento",
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Resumo de Documentos"
+    ],
+    "temas": [
+      "Responsabilidade e Auditoria",
+      "Transparencia e Explicabilidade",
+      "IA Generativa",
+      "Alucinacao e Erro"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2023,
+      "citacoes": 698,
+      "acesso_aberto": true,
+      "doi": "10.52202/075280-1915",
+      "autores": [
+        "Neel Guha",
+        "Julian Nyarko",
+        "Daniel E. Ho",
+        "Christopher Ré",
+        "Adam Chilton"
+      ],
+      "veiculo": "neural information processing systems",
+      "velocidade": 232.7,
+      "aceleracao": null,
+      "citacoes_ano_recente": 159
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1007/s10506-019-09255-y",
+    "nome": "Using machine learning to predict decisions of the European Court of Human Rights",
+    "url": "https://doi.org/10.1007/s10506-019-09255-y",
+    "resumo": "Estudo usa processamento de linguagem natural para prever decisoes da Corte Europeia de Direitos Humanos, com acuracia media de 75%, caindo para 58-68% ao prever casos futuros. E referencia classica sobre limites da predicao judicial automatizada, util para debates sobre jurimetria no Brasil.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Uniao Europeia",
+      "Conselho da Europa"
+    ],
+    "orgaos": [
+      "Corte Internacional"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Jurimetria e Estatistica",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Transparencia e Explicabilidade",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.85,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-09-04",
+    "sinais": {
+      "ano": 2019,
+      "citacoes": 666,
+      "acesso_aberto": true,
+      "doi": "10.1007/s10506-019-09255-y",
+      "autores": [
+        "Masha Medvedeva",
+        "Michel Vols",
+        "Martijn Wieling"
+      ],
+      "veiculo": "Artificial Intelligence and Law",
+      "velocidade": 95.1,
+      "aceleracao": 1.24,
+      "citacoes_ano_recente": 108
     },
     "tipo": "artigo"
   },
@@ -168,155 +218,16 @@
     "coletado_em": "2026-09-04",
     "sinais": {
       "ano": 2020,
-      "citacoes": 231,
+      "citacoes": 437,
       "acesso_aberto": true,
       "doi": "10.1007/s12027-020-00602-0",
       "autores": [
         "Aleš Završník"
       ],
       "veiculo": "ERA Forum",
-      "velocidade": 38.5,
-      "aceleracao": 1.04,
-      "citacoes_ano_recente": 39
-    },
-    "tipo": "artigo"
-  },
-  {
-    "id": "doi.org/10.53637/zgux2213",
-    "nome": "Judge v Robot? Artificial Intelligence and Judicial Decision-Making",
-    "url": "https://doi.org/10.53637/zgux2213",
-    "resumo": "Texto classico de Tania Sourdin discute em que medida a IA pode substituir, apoiar ou complementar o papel do juiz, sobretudo em litigios civeis de menor complexidade. E referencia teorica direta para o debate brasileiro sobre limites da automacao no julgamento.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Global"
-    ],
-    "orgaos": [
-      "Primeiro Grau",
-      "Tribunal de Justica Estadual"
-    ],
-    "fases": [
-      "Julgamento",
-      "Triagem e Distribuicao"
-    ],
-    "aplicacoes": [
-      "Minutas e Redacao de Decisoes",
-      "Classificacao e Triagem de Processos"
-    ],
-    "temas": [
-      "Devido Processo Legal",
-      "Governanca e Regulacao",
-      "Produtividade e Eficiencia"
-    ],
-    "confianca": 0.85,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-09-04",
-    "sinais": {
-      "ano": 2018,
-      "citacoes": 206,
-      "acesso_aberto": true,
-      "doi": "10.53637/zgux2213",
-      "autores": [
-        "Tania Sourdin"
-      ],
-      "veiculo": "University of New South Wales law journal",
-      "velocidade": 25.8,
-      "aceleracao": 1.64,
-      "citacoes_ano_recente": 36
-    },
-    "tipo": "artigo"
-  },
-  {
-    "id": "doi.org/10.1007/s10506-021-09294-4",
-    "nome": "Preserving the rule of law in the era of artificial intelligence (AI)",
-    "url": "https://doi.org/10.1007/s10506-021-09294-4",
-    "resumo": "Artigo analisa como sistemas de IA de decisao automatizada ameacam o Estado de Direito, com foco no uso de IA para auxiliar juizes em decisoes judiciais. Discute garantias juridicas necessarias, tema diretamente util ao debate brasileiro sobre limites da IA no julgamento.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Global",
-      "Uniao Europeia"
-    ],
-    "orgaos": [
-      "Conselho ou Orgao de Governanca"
-    ],
-    "fases": [
-      "Julgamento"
-    ],
-    "aplicacoes": [
-      "Minutas e Redacao de Decisoes",
-      "Avaliacao de Risco de Pessoas"
-    ],
-    "temas": [
-      "Devido Processo Legal",
-      "Governanca e Regulacao",
-      "Transparencia e Explicabilidade"
-    ],
-    "confianca": 0.8,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-09-04",
-    "sinais": {
-      "ano": 2021,
-      "citacoes": 166,
-      "acesso_aberto": true,
-      "doi": "10.1007/s10506-021-09294-4",
-      "autores": [
-        "Stanley Greenstein"
-      ],
-      "veiculo": "Artificial Intelligence and Law",
-      "velocidade": 33.2,
-      "aceleracao": 1.59,
-      "citacoes_ano_recente": 45
-    },
-    "tipo": "artigo"
-  },
-  {
-    "id": "doi.org/10.2139/ssrn.4583531",
-    "nome": "Legalbench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
-    "url": "https://doi.org/10.2139/ssrn.4583531",
-    "resumo": "O LegalBench e um benchmark colaborativo para medir raciocinio juridico em grandes modelos de linguagem. Importa ao Judiciario por oferecer metrica de avaliacao da confiabilidade de LLMs antes de sua adocao em tarefas juridicas.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Estados Unidos",
-      "Global"
-    ],
-    "orgaos": [
-      "Conselho ou Orgao de Governanca"
-    ],
-    "fases": [
-      "Julgamento",
-      "Gestao Administrativa"
-    ],
-    "aplicacoes": [
-      "Pesquisa de Jurisprudencia",
-      "Resumo de Documentos"
-    ],
-    "temas": [
-      "IA Generativa",
-      "Responsabilidade e Auditoria",
-      "Alucinacao e Erro",
-      "Transparencia e Explicabilidade"
-    ],
-    "confianca": 0.75,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-09-04",
-    "sinais": {
-      "ano": 2023,
-      "citacoes": 154,
-      "acesso_aberto": true,
-      "doi": "10.2139/ssrn.4583531",
-      "autores": [
-        "Neel Guha",
-        "Julian Nyarko",
-        "Daniel E. Ho",
-        "Christopher Ré",
-        "Adam Chilton"
-      ],
-      "veiculo": "SSRN Electronic Journal",
-      "velocidade": 51.3,
-      "aceleracao": null,
-      "citacoes_ano_recente": 74
+      "velocidade": 72.8,
+      "aceleracao": 1.35,
+      "citacoes_ano_recente": 81
     },
     "tipo": "artigo"
   },
@@ -353,7 +264,7 @@
     "coletado_em": "2026-09-04",
     "sinais": {
       "ano": 2024,
-      "citacoes": 151,
+      "citacoes": 407,
       "acesso_aberto": true,
       "doi": "10.1016/j.aiopen.2024.09.002",
       "autores": [
@@ -364,9 +275,375 @@
         "Philip S. Yu"
       ],
       "veiculo": "AI Open",
-      "velocidade": 75.5,
+      "velocidade": 203.5,
+      "aceleracao": null,
+      "citacoes_ano_recente": 166
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.53637/zgux2213",
+    "nome": "Judge v Robot? Artificial Intelligence and Judicial Decision-Making",
+    "url": "https://doi.org/10.53637/zgux2213",
+    "resumo": "Texto classico de Tania Sourdin discute em que medida a IA pode substituir, apoiar ou complementar o papel do juiz, sobretudo em litigios civeis de menor complexidade. E referencia teorica direta para o debate brasileiro sobre limites da automacao no julgamento.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Primeiro Grau",
+      "Tribunal de Justica Estadual"
+    ],
+    "fases": [
+      "Julgamento",
+      "Triagem e Distribuicao"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Classificacao e Triagem de Processos"
+    ],
+    "temas": [
+      "Devido Processo Legal",
+      "Governanca e Regulacao",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.85,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-09-04",
+    "sinais": {
+      "ano": 2018,
+      "citacoes": 404,
+      "acesso_aberto": true,
+      "doi": "10.53637/zgux2213",
+      "autores": [
+        "Tania Sourdin"
+      ],
+      "veiculo": "University of New South Wales law journal",
+      "velocidade": 50.5,
+      "aceleracao": 1.77,
+      "citacoes_ano_recente": 68
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.48550/arxiv.2309.11325",
+    "nome": "DISC-LawLLM: Fine-tuning Large Language Models for Intelligent Legal Services",
+    "url": "https://doi.org/10.48550/arxiv.2309.11325",
+    "resumo": "O DISC-LawLLM e um modelo de linguagem ajustado para servicos juridicos no dominio judicial chines, com modulo de recuperacao e benchmark proprio de avaliacao. Interessa como referencia tecnica para iniciativas de LLM juridico em lingua e sistema legal especificos.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "China"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Atendimento ao Cidadao",
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Atendimento e Chatbot",
+      "Pesquisa de Jurisprudencia",
+      "Resumo de Documentos"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Acesso a Justica",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.65,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2023,
+      "citacoes": 332,
+      "acesso_aberto": true,
+      "doi": "10.48550/arxiv.2309.11325",
+      "autores": [
+        "Shengbin Yue",
+        "Wei Chen",
+        "Siyuan Wang",
+        "Bingxuan Li",
+        "Chenchen Shen"
+      ],
+      "veiculo": "arXiv",
+      "velocidade": 110.7,
+      "aceleracao": null,
+      "citacoes_ano_recente": 118
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1007/s10506-021-09294-4",
+    "nome": "Preserving the rule of law in the era of artificial intelligence (AI)",
+    "url": "https://doi.org/10.1007/s10506-021-09294-4",
+    "resumo": "Artigo analisa como sistemas de IA de decisao automatizada ameacam o Estado de Direito, com foco no uso de IA para auxiliar juizes em decisoes judiciais. Discute garantias juridicas necessarias, tema diretamente util ao debate brasileiro sobre limites da IA no julgamento.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global",
+      "Uniao Europeia"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Avaliacao de Risco de Pessoas"
+    ],
+    "temas": [
+      "Devido Processo Legal",
+      "Governanca e Regulacao",
+      "Transparencia e Explicabilidade"
+    ],
+    "confianca": 0.8,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-09-04",
+    "sinais": {
+      "ano": 2021,
+      "citacoes": 317,
+      "acesso_aberto": true,
+      "doi": "10.1007/s10506-021-09294-4",
+      "autores": [
+        "Stanley Greenstein"
+      ],
+      "veiculo": "Artificial Intelligence and Law",
+      "velocidade": 63.4,
+      "aceleracao": 2.27,
+      "citacoes_ano_recente": 103
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.2139/ssrn.4539836",
+    "nome": "AI Assistance in Legal Analysis: An Empirical Study",
+    "url": "https://doi.org/10.2139/ssrn.4539836",
+    "resumo": "Estudo empirico de Choi e Schwarcz mede o efeito da assistencia de IA generativa no desempenho de analise juridica. Interessa ao Judiciario como evidencia sobre ganhos e limites do uso de LLMs em tarefas de redacao e analise juridica.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Produtividade e Eficiencia",
+      "Capacitacao e Pessoas",
+      "Alucinacao e Erro"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-09-04",
+    "sinais": {
+      "ano": 2023,
+      "citacoes": 175,
+      "acesso_aberto": true,
+      "doi": "10.2139/ssrn.4539836",
+      "autores": [
+        "Jonathan H. Choi",
+        "Daniel Schwarcz"
+      ],
+      "veiculo": "SSRN Electronic Journal",
+      "velocidade": 58.3,
       "aceleracao": null,
       "citacoes_ano_recente": 65
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1080/10345329.2019.1658694",
+    "nome": "Predicting risk in criminal procedure: actuarial tools, algorithms, AI and judicial decision-making",
+    "url": "https://doi.org/10.1080/10345329.2019.1658694",
+    "resumo": "Artigo analisa o uso de ferramentas atuariais, algoritmos e IA para avaliacao de risco em fianca, sentenca e livramento condicional, area tradicionalmente de discricao judicial. Levanta preocupacoes eticas sobre justica individualizada e serve de referencia para debates sobre risco algoritmico no processo penal.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Execucao e Cumprimento",
+      "Instrucao Probatoria"
+    ],
+    "aplicacoes": [
+      "Avaliacao de Risco de Pessoas"
+    ],
+    "temas": [
+      "Devido Processo Legal"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-09-04",
+    "sinais": {
+      "ano": 2019,
+      "citacoes": 166,
+      "acesso_aberto": false,
+      "doi": "10.1080/10345329.2019.1658694",
+      "autores": [
+        "Carolyn McKay"
+      ],
+      "veiculo": "Current Issues in Criminal Justice",
+      "velocidade": 23.7,
+      "aceleracao": 1.97,
+      "citacoes_ano_recente": 37
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1016/j.artint.2024.104145",
+    "nome": "Exploring the psychology of LLMs’ moral and legal reasoning",
+    "url": "https://doi.org/10.1016/j.artint.2024.104145",
+    "resumo": "Estudo investiga o raciocinio moral e juridico de LLMs com metodos da psicologia experimental, comparando respostas dos modelos a padroes humanos. Ajuda a dimensionar limites e vieses no uso de IA generativa em tarefas decisorias.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global",
+      "Brasil"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Vies e Discriminacao",
+      "Transparencia e Explicabilidade"
+    ],
+    "confianca": 0.6,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2024,
+      "citacoes": 164,
+      "acesso_aberto": true,
+      "doi": "10.1016/j.artint.2024.104145",
+      "autores": [
+        "Guilherme Almeida",
+        "José Luiz Nunes",
+        "Neele Engelmann",
+        "Alex Wiegmann",
+        "Marcelo de Araújo"
+      ],
+      "veiculo": "Artificial Intelligence",
+      "velocidade": 82,
+      "aceleracao": null,
+      "citacoes_ano_recente": 83
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1007/s10506-023-09361-y",
+    "nome": "Mining legal arguments in court decisions",
+    "url": "https://doi.org/10.1007/s10506-023-09361-y",
+    "resumo": "Artigo propoe novo esquema de anotacao e modelos de NLP para mineracao de argumentos juridicos em decisoes da Corte Europeia de Direitos Humanos. Interessa a quem busca extracao automatica de fundamentos e analise de jurisprudencia.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Conselho da Europa",
+      "Global"
+    ],
+    "orgaos": [
+      "Corte Internacional"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Extracao de Dados de Documentos",
+      "Pesquisa de Jurisprudencia",
+      "Classificacao e Triagem de Processos"
+    ],
+    "temas": [
+      "Transparencia e Explicabilidade",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.8,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-10-01",
+    "sinais": {
+      "ano": 2023,
+      "citacoes": 162,
+      "acesso_aberto": true,
+      "doi": "10.1007/s10506-023-09361-y",
+      "autores": [
+        "Ivan Habernal",
+        "Daniel R. Faber",
+        "Nicola Recchia",
+        "Sebastian Bretthauer",
+        "Iryna Gurevych"
+      ],
+      "veiculo": "Artificial Intelligence and Law",
+      "velocidade": 54,
+      "aceleracao": null,
+      "citacoes_ano_recente": 45
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.48550/arxiv.2212.01326",
+    "nome": "Legal Prompting: Teaching a Language Model to Think Like a Lawyer",
+    "url": "https://doi.org/10.48550/arxiv.2212.01326",
+    "resumo": "Estudo testa tecnicas de prompting (chain-of-thought e estrutura IRAC) em modelos de linguagem para tarefas de inferencia juridica do exame da ordem japones, com ganhos expressivos de acuracia. Interessa a quem desenha ferramentas de apoio a pesquisa e raciocinio juridico assistido por IA.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Produtividade e Eficiencia",
+      "Transparencia e Explicabilidade"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2022,
+      "citacoes": 161,
+      "acesso_aberto": true,
+      "doi": "10.48550/arxiv.2212.01326",
+      "autores": [
+        "Fangyi Yu",
+        "Lee Quartey",
+        "Frank Schilder"
+      ],
+      "veiculo": "arXiv",
+      "velocidade": 40.3,
+      "aceleracao": 1.07,
+      "citacoes_ano_recente": 43
     },
     "tipo": "artigo"
   },
@@ -400,58 +677,107 @@
     "coletado_em": "2026-09-04",
     "sinais": {
       "ano": 2018,
-      "citacoes": 120,
+      "citacoes": 153,
       "acesso_aberto": true,
       "doi": "10.1007/s10506-018-9237-x",
       "autores": [
         "Daniel L. Chen"
       ],
       "veiculo": "Artificial Intelligence and Law",
-      "velocidade": 15,
-      "aceleracao": 0.45,
-      "citacoes_ano_recente": 8
+      "velocidade": 19.1,
+      "aceleracao": 0.48,
+      "citacoes_ano_recente": 10
     },
     "tipo": "artigo"
   },
   {
-    "id": "doi.org/10.1080/10345329.2019.1658694",
-    "nome": "Predicting risk in criminal procedure: actuarial tools, algorithms, AI and judicial decision-making",
-    "url": "https://doi.org/10.1080/10345329.2019.1658694",
-    "resumo": "Artigo analisa o uso de ferramentas atuariais, algoritmos e IA para avaliacao de risco em fianca, sentenca e livramento condicional, area tradicionalmente de discricao judicial. Levanta preocupacoes eticas sobre justica individualizada e serve de referencia para debates sobre risco algoritmico no processo penal.",
+    "id": "doi.org/10.2139/ssrn.4583531",
+    "nome": "Legalbench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+    "url": "https://doi.org/10.2139/ssrn.4583531",
+    "resumo": "O LegalBench e um benchmark colaborativo para medir raciocinio juridico em grandes modelos de linguagem. Importa ao Judiciario por oferecer metrica de avaliacao da confiabilidade de LLMs antes de sua adocao em tarefas juridicas.",
     "verificacao": "fonte_primaria",
     "verificacao_motivo": "link para a propria obra (doi.org)",
     "paises": [
+      "Estados Unidos",
       "Global"
     ],
     "orgaos": [
-      "Primeiro Grau"
+      "Conselho ou Orgao de Governanca"
     ],
     "fases": [
       "Julgamento",
-      "Execucao e Cumprimento",
-      "Instrucao Probatoria"
+      "Gestao Administrativa"
     ],
     "aplicacoes": [
-      "Avaliacao de Risco de Pessoas"
+      "Pesquisa de Jurisprudencia",
+      "Resumo de Documentos"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Responsabilidade e Auditoria",
+      "Alucinacao e Erro",
+      "Transparencia e Explicabilidade"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-09-04",
+    "sinais": {
+      "ano": 2023,
+      "citacoes": 152,
+      "acesso_aberto": true,
+      "doi": "10.2139/ssrn.4583531",
+      "autores": [
+        "Neel Guha",
+        "Julian Nyarko",
+        "Daniel E. Ho",
+        "Christopher Ré",
+        "Adam Chilton"
+      ],
+      "veiculo": "SSRN Electronic Journal",
+      "velocidade": 50.7,
+      "aceleracao": null,
+      "citacoes_ano_recente": 68
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1515/ajle-2020-0008",
+    "nome": "The Impact of Artificial Intelligence on the Right to a Fair Trial: Towards a Robot Judge?",
+    "url": "https://doi.org/10.1515/ajle-2020-0008",
+    "resumo": "Artigo analisa o impacto da IA sobre o direito ao processo justo (art. 6 CEDH), distinguindo assistentes de IA para juizes e o chamado 'juiz-robo' que decidiria autonomamente. Conclui pela preferencia do modelo assistivo, oferecendo parametros uteis ao debate brasileiro sobre limites da automacao decisoria.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Conselho da Europa",
+      "Uniao Europeia",
+      "Global"
+    ],
+    "orgaos": [
+      "Corte Internacional",
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes"
     ],
     "temas": [
       "Devido Processo Legal"
     ],
-    "confianca": 0.7,
+    "confianca": 0.8,
     "classificado_por": "claude-opus-5",
     "coletado_em": "2026-09-04",
     "sinais": {
-      "ano": 2019,
-      "citacoes": 105,
+      "ano": 2020,
+      "citacoes": 121,
       "acesso_aberto": false,
-      "doi": "10.1080/10345329.2019.1658694",
+      "doi": "10.1515/ajle-2020-0008",
       "autores": [
-        "Carolyn McKay"
+        "Jasper Ulenaers"
       ],
-      "veiculo": "Current Issues in Criminal Justice",
-      "velocidade": 15,
-      "aceleracao": 1.64,
-      "citacoes_ano_recente": 22
+      "veiculo": "Asian Journal of Law and Economics",
+      "velocidade": 20.2,
+      "aceleracao": 1.07,
+      "citacoes_ano_recente": 19
     },
     "tipo": "artigo"
   },
@@ -501,140 +827,6 @@
     "tipo": "artigo"
   },
   {
-    "id": "doi.org/10.1007/s10506-023-09361-y",
-    "nome": "Mining legal arguments in court decisions",
-    "url": "https://doi.org/10.1007/s10506-023-09361-y",
-    "resumo": "Artigo propoe novo esquema de anotacao e modelos de NLP para mineracao de argumentos juridicos em decisoes da Corte Europeia de Direitos Humanos. Interessa a quem busca extracao automatica de fundamentos e analise de jurisprudencia.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Conselho da Europa",
-      "Global"
-    ],
-    "orgaos": [
-      "Corte Internacional"
-    ],
-    "fases": [
-      "Julgamento",
-      "Recursos e Precedentes"
-    ],
-    "aplicacoes": [
-      "Extracao de Dados de Documentos",
-      "Pesquisa de Jurisprudencia",
-      "Classificacao e Triagem de Processos"
-    ],
-    "temas": [
-      "Transparencia e Explicabilidade",
-      "Produtividade e Eficiencia"
-    ],
-    "confianca": 0.8,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-10-01",
-    "sinais": {
-      "ano": 2023,
-      "citacoes": 83,
-      "acesso_aberto": true,
-      "doi": "10.1007/s10506-023-09361-y",
-      "autores": [
-        "Ivan Habernal",
-        "Daniel R. Faber",
-        "Nicola Recchia",
-        "Sebastian Bretthauer",
-        "Iryna Gurevych"
-      ],
-      "veiculo": "Artificial Intelligence and Law",
-      "velocidade": 27.7,
-      "aceleracao": null,
-      "citacoes_ano_recente": 21
-    },
-    "tipo": "artigo"
-  },
-  {
-    "id": "doi.org/10.2139/ssrn.4539836",
-    "nome": "AI Assistance in Legal Analysis: An Empirical Study",
-    "url": "https://doi.org/10.2139/ssrn.4539836",
-    "resumo": "Estudo empirico de Choi e Schwarcz mede o efeito da assistencia de IA generativa no desempenho de analise juridica. Interessa ao Judiciario como evidencia sobre ganhos e limites do uso de LLMs em tarefas de redacao e analise juridica.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Estados Unidos"
-    ],
-    "orgaos": [
-      "Conselho ou Orgao de Governanca"
-    ],
-    "fases": [
-      "Gestao Administrativa"
-    ],
-    "aplicacoes": [
-      "Minutas e Redacao de Decisoes"
-    ],
-    "temas": [
-      "IA Generativa",
-      "Produtividade e Eficiencia",
-      "Capacitacao e Pessoas",
-      "Alucinacao e Erro"
-    ],
-    "confianca": 0.7,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-09-04",
-    "sinais": {
-      "ano": 2023,
-      "citacoes": 80,
-      "acesso_aberto": true,
-      "doi": "10.2139/ssrn.4539836",
-      "autores": [
-        "Jonathan H. Choi",
-        "Daniel Schwarcz"
-      ],
-      "veiculo": "SSRN Electronic Journal",
-      "velocidade": 26.7,
-      "aceleracao": null,
-      "citacoes_ano_recente": 32
-    },
-    "tipo": "artigo"
-  },
-  {
-    "id": "doi.org/10.1515/ajle-2020-0008",
-    "nome": "The Impact of Artificial Intelligence on the Right to a Fair Trial: Towards a Robot Judge?",
-    "url": "https://doi.org/10.1515/ajle-2020-0008",
-    "resumo": "Artigo analisa o impacto da IA sobre o direito ao processo justo (art. 6 CEDH), distinguindo assistentes de IA para juizes e o chamado 'juiz-robo' que decidiria autonomamente. Conclui pela preferencia do modelo assistivo, oferecendo parametros uteis ao debate brasileiro sobre limites da automacao decisoria.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Conselho da Europa",
-      "Uniao Europeia",
-      "Global"
-    ],
-    "orgaos": [
-      "Corte Internacional",
-      "Conselho ou Orgao de Governanca"
-    ],
-    "fases": [],
-    "aplicacoes": [
-      "Minutas e Redacao de Decisoes"
-    ],
-    "temas": [
-      "Devido Processo Legal"
-    ],
-    "confianca": 0.8,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-09-04",
-    "sinais": {
-      "ano": 2020,
-      "citacoes": 80,
-      "acesso_aberto": false,
-      "doi": "10.1515/ajle-2020-0008",
-      "autores": [
-        "Jasper Ulenaers"
-      ],
-      "veiculo": "Asian Journal of Law and Economics",
-      "velocidade": 13.3,
-      "aceleracao": 0.96,
-      "citacoes_ano_recente": 13
-    },
-    "tipo": "artigo"
-  },
-  {
     "id": "doi.org/10.1007/s44163-026-00902-3",
     "nome": "Challenges for generative AI in legal reasoning",
     "url": "https://doi.org/10.1007/s44163-026-00902-3",
@@ -667,7 +859,7 @@
     "coletado_em": "2026-10-01",
     "sinais": {
       "ano": 2026,
-      "citacoes": 8,
+      "citacoes": 34,
       "acesso_aberto": true,
       "doi": "10.1007/s44163-026-00902-3",
       "autores": [
@@ -675,7 +867,57 @@
         "Tuula Linna"
       ],
       "veiculo": "Discover Artificial Intelligence",
-      "velocidade": 8,
+      "velocidade": 34,
+      "aceleracao": null,
+      "citacoes_ano_recente": 1
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1016/j.ipm.2026.105030",
+    "nome": "Benchmarking multi-step legal reasoning and analyzing Chain-of-Thought effects in Large Language Models",
+    "url": "https://doi.org/10.1016/j.ipm.2026.105030",
+    "resumo": "Artigo propoe benchmark de raciocinio juridico em multiplas etapas e analisa efeitos de Chain-of-Thought em LLMs. Interessa ao Judiciario por medir limites e erros de modelos aplicados a analise juridica.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global",
+      "China"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia",
+      "Resumo de Documentos"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Alucinacao e Erro",
+      "Transparencia e Explicabilidade"
+    ],
+    "confianca": 0.65,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 22,
+      "acesso_aberto": true,
+      "doi": "10.1016/j.ipm.2026.105030",
+      "autores": [
+        "Wenhan Yu",
+        "Xinbo Lin",
+        "Lanxin Ni",
+        "Jinhua Cheng",
+        "Lei Sha"
+      ],
+      "veiculo": "Information Processing & Management",
+      "velocidade": 22,
       "aceleracao": null,
       "citacoes_ano_recente": 0
     },
@@ -713,7 +955,7 @@
     "coletado_em": "2026-10-01",
     "sinais": {
       "ano": 2026,
-      "citacoes": 5,
+      "citacoes": 17,
       "acesso_aberto": false,
       "doi": "10.1016/j.cosrev.2026.100906",
       "autores": [
@@ -724,9 +966,9 @@
         "Quanjun Zhang"
       ],
       "veiculo": "Computer Science Review",
-      "velocidade": 5,
+      "velocidade": 17,
       "aceleracao": null,
-      "citacoes_ano_recente": 0
+      "citacoes_ano_recente": 1
     },
     "tipo": "artigo"
   },
@@ -762,7 +1004,7 @@
     "coletado_em": "2026-11-01",
     "sinais": {
       "ano": 2026,
-      "citacoes": 5,
+      "citacoes": 17,
       "acesso_aberto": true,
       "doi": "10.1016/j.websem.2026.100879",
       "autores": [
@@ -773,104 +1015,9 @@
         "Siyu Chen"
       ],
       "veiculo": "Journal of Web Semantics",
-      "velocidade": 5,
+      "velocidade": 17,
       "aceleracao": null,
-      "citacoes_ano_recente": 2
-    },
-    "tipo": "artigo"
-  },
-  {
-    "id": "doi.org/10.48161/qtj.v4n4a77",
-    "nome": "AI Integration in Legal Decision-Making: Innovations and Challenges",
-    "url": "https://doi.org/10.48161/qtj.v4n4a77",
-    "resumo": "Estudo examina a integracao de IA na tomada de decisao juridica, com foco em fundamentos conceituais, arquiteturas tecnicas e implicacoes regulatorias. Discute transparencia, responsabilizacao, equidade e devido processo, temas centrais para governanca de IA em tribunais.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Global"
-    ],
-    "orgaos": [
-      "Conselho ou Orgao de Governanca",
-      "Primeiro Grau"
-    ],
-    "fases": [
-      "Julgamento",
-      "Gestao Administrativa"
-    ],
-    "aplicacoes": [
-      "Minutas e Redacao de Decisoes",
-      "Avaliacao de Risco de Pessoas"
-    ],
-    "temas": [
-      "Governanca e Regulacao",
-      "Transparencia e Explicabilidade",
-      "Devido Processo Legal",
-      "Responsabilidade e Auditoria"
-    ],
-    "confianca": 0.8,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-10-01",
-    "sinais": {
-      "ano": 2025,
-      "citacoes": 4,
-      "acesso_aberto": true,
-      "doi": "10.48161/qtj.v4n4a77",
-      "autores": [
-        "Salvatore Vitale",
-        "Deepika Kulhari",
-        "Priscila Caneparo"
-      ],
-      "veiculo": "Qubahan Techno Journal",
-      "velocidade": 4,
-      "aceleracao": null,
-      "citacoes_ano_recente": 1
-    },
-    "tipo": "artigo"
-  },
-  {
-    "id": "doi.org/10.48161/qtj.v4n4a76",
-    "nome": "Impact of Digital Technologies on Legal Theory and Practice",
-    "url": "https://doi.org/10.48161/qtj.v4n4a76",
-    "resumo": "Artigo examina como IA, big data e blockchain remodelam teoria e pratica juridicas, incluindo eficiencia e acesso a justica em tribunais, alem de desafios de accountability. Util como panorama comparado sobre governanca algoritmica na justica.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Global"
-    ],
-    "orgaos": [
-      "Conselho ou Orgao de Governanca"
-    ],
-    "fases": [
-      "Gestao Administrativa",
-      "Julgamento",
-      "Atendimento ao Cidadao"
-    ],
-    "aplicacoes": [
-      "Jurimetria e Estatistica",
-      "Minutas e Redacao de Decisoes"
-    ],
-    "temas": [
-      "Governanca e Regulacao",
-      "Acesso a Justica",
-      "Responsabilidade e Auditoria",
-      "Produtividade e Eficiencia"
-    ],
-    "confianca": 0.7,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-10-01",
-    "sinais": {
-      "ano": 2025,
-      "citacoes": 4,
-      "acesso_aberto": true,
-      "doi": "10.48161/qtj.v4n4a76",
-      "autores": [
-        "E. E. Gulyaeva",
-        "Helen Grace Felix"
-      ],
-      "veiculo": "Qubahan Techno Journal",
-      "velocidade": 4,
-      "aceleracao": null,
-      "citacoes_ano_recente": 1
+      "citacoes_ano_recente": 8
     },
     "tipo": "artigo"
   },
@@ -908,7 +1055,7 @@
     "coletado_em": "2026-10-01",
     "sinais": {
       "ano": 2026,
-      "citacoes": 4,
+      "citacoes": 8,
       "acesso_aberto": true,
       "doi": "10.22495/clgrv8i2p7",
       "autores": [
@@ -918,9 +1065,104 @@
         "Gehad Mohamed Abdelaziz"
       ],
       "veiculo": "Corporate Law & Governance Review",
-      "velocidade": 4,
+      "velocidade": 8,
       "aceleracao": null,
       "citacoes_ano_recente": 0
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.48161/qtj.v4n4a76",
+    "nome": "Impact of Digital Technologies on Legal Theory and Practice",
+    "url": "https://doi.org/10.48161/qtj.v4n4a76",
+    "resumo": "Artigo examina como IA, big data e blockchain remodelam teoria e pratica juridicas, incluindo eficiencia e acesso a justica em tribunais, alem de desafios de accountability. Util como panorama comparado sobre governanca algoritmica na justica.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Gestao Administrativa",
+      "Julgamento",
+      "Atendimento ao Cidadao"
+    ],
+    "aplicacoes": [
+      "Jurimetria e Estatistica",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Acesso a Justica",
+      "Responsabilidade e Auditoria",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-10-01",
+    "sinais": {
+      "ano": 2025,
+      "citacoes": 7,
+      "acesso_aberto": true,
+      "doi": "10.48161/qtj.v4n4a76",
+      "autores": [
+        "E. E. Gulyaeva",
+        "Helen Grace Felix"
+      ],
+      "veiculo": "Qubahan Techno Journal",
+      "velocidade": 7,
+      "aceleracao": null,
+      "citacoes_ano_recente": 1
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.48161/qtj.v4n4a77",
+    "nome": "AI Integration in Legal Decision-Making: Innovations and Challenges",
+    "url": "https://doi.org/10.48161/qtj.v4n4a77",
+    "resumo": "Estudo examina a integracao de IA na tomada de decisao juridica, com foco em fundamentos conceituais, arquiteturas tecnicas e implicacoes regulatorias. Discute transparencia, responsabilizacao, equidade e devido processo, temas centrais para governanca de IA em tribunais.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Avaliacao de Risco de Pessoas"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Transparencia e Explicabilidade",
+      "Devido Processo Legal",
+      "Responsabilidade e Auditoria"
+    ],
+    "confianca": 0.8,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-10-01",
+    "sinais": {
+      "ano": 2025,
+      "citacoes": 6,
+      "acesso_aberto": true,
+      "doi": "10.48161/qtj.v4n4a77",
+      "autores": [
+        "Salvatore Vitale",
+        "Deepika Kulhari",
+        "Priscila Caneparo"
+      ],
+      "veiculo": "Qubahan Techno Journal",
+      "velocidade": 6,
+      "aceleracao": null,
+      "citacoes_ano_recente": 1
     },
     "tipo": "artigo"
   },
@@ -957,7 +1199,7 @@
     "coletado_em": "2026-10-01",
     "sinais": {
       "ano": 2025,
-      "citacoes": 4,
+      "citacoes": 6,
       "acesso_aberto": true,
       "doi": "10.1145/3731443.3771354",
       "autores": [
@@ -968,7 +1210,7 @@
         "Ryohei Hisano"
       ],
       "veiculo": "nao informado",
-      "velocidade": 4,
+      "velocidade": 6,
       "aceleracao": null,
       "citacoes_ano_recente": 1
     },
@@ -1008,7 +1250,7 @@
     "coletado_em": "2026-10-01",
     "sinais": {
       "ano": 2025,
-      "citacoes": 3,
+      "citacoes": 6,
       "acesso_aberto": true,
       "doi": "10.37276/sjh.v7i2.570",
       "autores": [
@@ -1017,54 +1259,7 @@
         "Nurisnah Nurisnah"
       ],
       "veiculo": "SIGn Jurnal Hukum",
-      "velocidade": 3,
-      "aceleracao": null,
-      "citacoes_ano_recente": 0
-    },
-    "tipo": "artigo"
-  },
-  {
-    "id": "doi.org/10.1016/j.chbr.2026.101006",
-    "nome": "Mitigating algorithm aversion in the judiciary: How systemic dissatisfaction drives AI acceptance",
-    "url": "https://doi.org/10.1016/j.chbr.2026.101006",
-    "resumo": "Estudo com dados de survey nacional de Taiwan (2023) mede a aversao do publico a decisoes judiciais automatizadas e mostra que a insatisfacao com o sistema humano aumenta a aceitacao de 'juizes de IA'. Interessa ao Judiciario brasileiro como evidencia empirica sobre confianca publica e limites de aceitacao por tipo de causa.",
-    "verificacao": "fonte_primaria",
-    "verificacao_motivo": "link para a propria obra (doi.org)",
-    "paises": [
-      "Global"
-    ],
-    "orgaos": [
-      "Primeiro Grau",
-      "Conselho ou Orgao de Governanca"
-    ],
-    "fases": [
-      "Julgamento",
-      "Atendimento ao Cidadao"
-    ],
-    "aplicacoes": [
-      "Minutas e Redacao de Decisoes",
-      "Jurimetria e Estatistica"
-    ],
-    "temas": [
-      "Governanca e Regulacao",
-      "Acesso a Justica",
-      "Devido Processo Legal"
-    ],
-    "confianca": 0.7,
-    "classificado_por": "claude-opus-5",
-    "coletado_em": "2026-11-01",
-    "sinais": {
-      "ano": 2026,
-      "citacoes": 3,
-      "acesso_aberto": true,
-      "doi": "10.1016/j.chbr.2026.101006",
-      "autores": [
-        "Jing-Huey Shao",
-        "Wei-Ting Tsai",
-        "Bao-Yu Chen"
-      ],
-      "veiculo": "Computers in Human Behavior Reports",
-      "velocidade": 3,
+      "velocidade": 6,
       "aceleracao": null,
       "citacoes_ano_recente": 0
     },
@@ -1102,7 +1297,7 @@
     "coletado_em": "2026-11-01",
     "sinais": {
       "ano": 2026,
-      "citacoes": 3,
+      "citacoes": 6,
       "acesso_aberto": true,
       "doi": "10.1016/j.clsr.2025.106257",
       "autores": [
@@ -1113,6 +1308,389 @@
         "Antonio Pellicani"
       ],
       "veiculo": "Computer law & security review",
+      "velocidade": 6,
+      "aceleracao": null,
+      "citacoes_ano_recente": 0
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.5709/alp-02.01.2026-04",
+    "nome": "From Human Oversight to Cognitive Sovereignty: A Process-Based Governance Standard for AI-Assisted Legal Reasoning",
+    "url": "https://doi.org/10.5709/alp-02.01.2026-04",
+    "resumo": "O artigo propõe um padrao de governanca por processo para o raciocinio juridico assistido por IA, com uma metodologia de cinco etapas e um teste ex post de confianca na maquina. Apoia-se em casos de alucinacao e vies de automacao como Mata v. Avianca (EUA) e precedente indiano, tema diretamente util a magistrados e advogados que usam IA generativa.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Estados Unidos",
+      "India",
+      "Uniao Europeia"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Alucinacao e Erro",
+      "Responsabilidade e Auditoria",
+      "IA Generativa"
+    ],
+    "confianca": 0.85,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 6,
+      "acesso_aberto": true,
+      "doi": "10.5709/alp-02.01.2026-04",
+      "autores": [
+        "Shivam Shukla"
+      ],
+      "veiculo": "AI Law Politics",
+      "velocidade": 6,
+      "aceleracao": null,
+      "citacoes_ano_recente": 0
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1007/s10506-026-09524-7",
+    "nome": "Mining legal arguments to study judicial formalism",
+    "url": "https://doi.org/10.1007/s10506-026-09524-7",
+    "resumo": "Pesquisadores criaram o conjunto MADON, com 272 decisoes anotadas de tribunais superiores tchecos, e treinaram modelos de linguagem para detectar e classificar tipos de argumento em cerca de 300 mil decisoes. O trabalho mostra como aplicar PLN a analise em escala da fundamentacao judicial, com interesse para jurimetria e estudos de qualidade decisoria no Brasil.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Uniao Europeia",
+      "Global"
+    ],
+    "orgaos": [
+      "Tribunal Superior"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Jurimetria e Estatistica",
+      "Classificacao e Triagem de Processos",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Transparencia e Explicabilidade",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.8,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 6,
+      "acesso_aberto": true,
+      "doi": "10.1007/s10506-026-09524-7",
+      "autores": [
+        "Tomáš Koref",
+        "Lena Held",
+        "Mahammad Namazov",
+        "Yassine Thlija",
+        "Harun Kumru"
+      ],
+      "veiculo": "Artificial Intelligence and Law",
+      "velocidade": 6,
+      "aceleracao": null,
+      "citacoes_ano_recente": 3
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.48550/arxiv.2602.18916",
+    "nome": "Adaptive Collaboration of Arena-Based Argumentative LLMs for Explainable and Contestable Legal Reasoning",
+    "url": "https://doi.org/10.48550/arxiv.2602.18916",
+    "resumo": "Pesquisadores apresentam o ACAL, arquitetura neuro-simbolica multiagente com argumentacao bipolar e humano no circuito para produzir raciocinio juridico explicavel e contestavel. Relevante para discussoes sobre explicabilidade e controle humano no uso de LLMs em decisoes.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Transparencia e Explicabilidade",
+      "IA Generativa",
+      "Devido Processo Legal",
+      "Responsabilidade e Auditoria"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 6,
+      "acesso_aberto": true,
+      "doi": "10.48550/arxiv.2602.18916",
+      "autores": [
+        "Hoang-Loc Cao",
+        "Phuc Ho",
+        "Truong Thanh Hung Nguyen",
+        "Phuc Truong Loc Nguyen",
+        "Dinh Thien Loc Nguyen"
+      ],
+      "veiculo": "Proceedings of Machine Learning Research",
+      "velocidade": 6,
+      "aceleracao": null,
+      "citacoes_ano_recente": 0
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1016/j.chbr.2026.101006",
+    "nome": "Mitigating algorithm aversion in the judiciary: How systemic dissatisfaction drives AI acceptance",
+    "url": "https://doi.org/10.1016/j.chbr.2026.101006",
+    "resumo": "Estudo com dados de survey nacional de Taiwan (2023) mede a aversao do publico a decisoes judiciais automatizadas e mostra que a insatisfacao com o sistema humano aumenta a aceitacao de 'juizes de IA'. Interessa ao Judiciario brasileiro como evidencia empirica sobre confianca publica e limites de aceitacao por tipo de causa.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Primeiro Grau",
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento",
+      "Atendimento ao Cidadao"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Jurimetria e Estatistica"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Acesso a Justica",
+      "Devido Processo Legal"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-11-01",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 5,
+      "acesso_aberto": true,
+      "doi": "10.1016/j.chbr.2026.101006",
+      "autores": [
+        "Jing-Huey Shao",
+        "Wei-Ting Tsai",
+        "Bao-Yu Chen"
+      ],
+      "veiculo": "Computers in Human Behavior Reports",
+      "velocidade": 5,
+      "aceleracao": null,
+      "citacoes_ano_recente": 0
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.15294/lslr.v10i1.28681",
+    "nome": "The Use Of Artificial Intelligence In The Court Process In Indonesia: A Review Of Procedural Law On The Aspect Of Evidence And Decision-Making",
+    "url": "https://doi.org/10.15294/lslr.v10i1.28681",
+    "resumo": "Artigo analisa o uso de IA no processo judicial indonesio sob a otica do direito processual, nas fases de prova e de decisao, comparando com o marco regulatorio da Uniao Europeia. Cita o sistema Smart Assembly de distribuicao a juizes e o mecanismo de deteccao precoce da Suprema Corte para reduzir disparidade decisoria, casos uteis como comparacao para o Brasil.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global",
+      "Uniao Europeia"
+    ],
+    "orgaos": [
+      "Suprema Corte",
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento",
+      "Instrucao Probatoria",
+      "Triagem e Distribuicao"
+    ],
+    "aplicacoes": [
+      "Classificacao e Triagem de Processos",
+      "Deteccao de Casos Repetitivos",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Devido Processo Legal",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.78,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 4,
+      "acesso_aberto": true,
+      "doi": "10.15294/lslr.v10i1.28681",
+      "autores": [
+        "Abdul Jamil",
+        "Suhaizad Saifuddin"
+      ],
+      "veiculo": "Lex Scientia Law Review",
+      "velocidade": 4,
+      "aceleracao": null,
+      "citacoes_ano_recente": 0
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1177/2755323x261486564",
+    "nome": "Algorithmic Sentencing and Fairness Perceptions",
+    "url": "https://doi.org/10.1177/2755323x261486564",
+    "resumo": "Experimento com amostra representativa na Noruega (N=2222) mostra que o uso de IA na dosimetria da pena reduz a percepcao de justica mesmo quando o sistema e explicavel e apenas apoia o juiz. A lacuna aumenta na ausencia de explicabilidade, dado relevante para politicas de adocao de IA em decisoes penais.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Primeiro Grau",
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Avaliacao de Risco de Pessoas",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "Transparencia e Explicabilidade",
+      "Devido Processo Legal",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 3,
+      "acesso_aberto": true,
+      "doi": "10.1177/2755323x261486564",
+      "autores": [
+        "Henrik Litleré Bentsen",
+        "Mikael Poul Johannesson"
+      ],
+      "veiculo": "Journal of law & empirical analysis.",
+      "velocidade": 3,
+      "aceleracao": null,
+      "citacoes_ano_recente": 0
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.1016/j.iswa.2026.200727",
+    "nome": "ArabLJP: an evidence-grounded and retrieval-augmented LLM framework for reliable Arabic legal judgment prediction in statute-centric legal systems",
+    "url": "https://doi.org/10.1016/j.iswa.2026.200727",
+    "resumo": "Propoe o ArabLJP, arcabouco de predicao de decisoes judiciais em arabe com RAG ancorado em dispositivos legais e controle de alucinacao, usando dados de direito comercial saudita. Util como referencia tecnica para sistemas de apoio a decisao em ordenamentos de tradicao legislada, como o brasileiro.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "Global"
+    ],
+    "orgaos": [
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Alucinacao e Erro",
+      "IA Generativa",
+      "Transparencia e Explicabilidade"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 3,
+      "acesso_aberto": true,
+      "doi": "10.1016/j.iswa.2026.200727",
+      "autores": [
+        "A. Rafik Mohamed",
+        "Ezieddin Elmahjub",
+        "Khaled Bashir Shaban"
+      ],
+      "veiculo": "Intelligent Systems with Applications",
+      "velocidade": 3,
+      "aceleracao": null,
+      "citacoes_ano_recente": 0
+    },
+    "tipo": "artigo"
+  },
+  {
+    "id": "doi.org/10.48550/arxiv.2608.01292",
+    "nome": "CrossLex: A Source-Grounded Benchmark for Cross-Jurisdictional Legal Reasoning in Large Language Models",
+    "url": "https://doi.org/10.48550/arxiv.2608.01292",
+    "resumo": "Apresenta o CrossLex, benchmark com 6.149 instancias para avaliar se LLMs reconhecem variacoes de resultado juridico entre China, California e Alemanha a partir dos mesmos fatos. Importa para avaliar limites de modelos usados em pesquisa juridica em jurisdicoes distintas.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "link para a propria obra (doi.org)",
+    "paises": [
+      "China",
+      "Estados Unidos",
+      "Alemanha"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Resumo de Documentos"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Alucinacao e Erro",
+      "Transparencia e Explicabilidade"
+    ],
+    "confianca": 0.65,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "ano": 2026,
+      "citacoes": 3,
+      "acesso_aberto": true,
+      "doi": "10.48550/arxiv.2608.01292",
+      "autores": [
+        "Xiaocui Yang",
+        "Xican Tan",
+        "Shoujie Chen",
+        "Shihan Xiao",
+        "Keke Tong"
+      ],
+      "veiculo": "arXiv",
       "velocidade": 3,
       "aceleracao": null,
       "citacoes_ano_recente": 0

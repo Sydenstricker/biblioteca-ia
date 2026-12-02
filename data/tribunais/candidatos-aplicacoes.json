@@ -14,5 +14,37 @@
     "titulo_da_noticia": "Poder Judiciário do Estado do Acre | Presidente do TJAC apresenta Humanize IA ao ouvidor nacional adjunto do CNJ",
     "data": "2026-11-01",
     "situacao": "a confirmar com fonte primaria"
+  },
+  {
+    "nome": "LuzIA",
+    "orgao": "TJES/CNJ",
+    "visto_em": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52NFZLajlnNWRvLUNfNTJWWUVUNkNtaWJZVzBWM1JfUlJDVEszX3RRanZLX056RGNSaWNFQXo4Uk5jWEdyb2lUMWVMcGxqSXJvUUE?oc=5",
+    "titulo_da_noticia": "O Conselho Nacional de Justiça (CNJ) disponibilizou a LuzIA para juízes leigos dos Juizados Especiais de todo o país. Desenvolvida pelo Tribunal de Justiça do E",
+    "data": "2026-12-02",
+    "situacao": "a confirmar com fonte primaria"
+  },
+  {
+    "nome": "Conecta",
+    "orgao": "CNJ",
+    "visto_em": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhHNExOVkpYWEt2cnd3dE1NSGhxaXpMVGN1aXIwTi1QUW9lREdDb1BvUllHN3pNdWNQZ3hkNjVwX1N3QXRsa2tBMmZmSVRJUWxlVTdpTGp4M1B2TGszSHRnOXBnZTZaS05ic0Q2N296WGZhZm5QV1FiQTJxV3M5cXFuV0lxYTdWZVNVcnh0dFVDNmh4?oc=5",
+    "titulo_da_noticia": "Conecta disponibiliza solução de IA para apoiar juizados especiais",
+    "data": "2026-12-02",
+    "situacao": "a confirmar com fonte primaria"
+  },
+  {
+    "nome": "ArabLJP",
+    "orgao": "nao informado",
+    "visto_em": "https://doi.org/10.1016/j.iswa.2026.200727",
+    "titulo_da_noticia": "ArabLJP: an evidence-grounded and retrieval-augmented LLM framework for reliable Arabic legal judgment prediction in statute-centric legal systems",
+    "data": "2026-12-02",
+    "situacao": "a confirmar com fonte primaria"
+  },
+  {
+    "nome": "Smart Assembly",
+    "orgao": "Judiciario da Indonesia",
+    "visto_em": "https://doi.org/10.15294/lslr.v10i1.28681",
+    "titulo_da_noticia": "The Use Of Artificial Intelligence In The Court Process In Indonesia: A Review Of Procedural Law On The Aspect Of Evidence And Decision-Making",
+    "data": "2026-12-02",
+    "situacao": "a confirmar com fonte primaria"
   }
 ]

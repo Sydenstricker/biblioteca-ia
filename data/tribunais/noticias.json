@@ -1,5 +1,823 @@
 [
   {
+    "id": "news.google.com/rss/articles/cbmi0afbvv95cuxor1ywuddta0hxbuqtnhrtnndlaencu1dtm1ngd1d4r3c0zjlutejzvl8wwgd5mg9lcmp1thyzvdf3dxljdgnewnzylvbqew1vbtd2zvj2bkvxvfj0ek4yven6mdjvnjq3rhjfq1pjsgxfswnqm0rqcldwchq1wnctdehwlum4mvhmwkdivu16t2xvt1mzothjmffhtew1efdyotewbkxbujm2rtzra08xwtdqy1c4szjmcgzrz01iqwznsjvlblfynm84ns1et1fn",
+    "nome": "Federal Judge Bans AI In Her Courtroom After Lawyer Uses It To Answer Her Questions",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR1YwUDdTa0hxbUQtNHRTNndlaENCU1dtM1NGd1d4R3c0ZjluTEJzVl8wWGd5MG9Lcmp1THYzVDF3dXlJdGNEWnZyLVBqeW1vbTd2ZVJ2bkVXVFJ0ek4yVEN6MDJvNjQ3RHJfQ1pJSGxFSWNQM0RqcldWcHQ1WnctdEhWLUM4MVhmWkdiVU16T2xVT1MzOThjMFFHTEw1eFdYOTEwbkxBUjM2RTZRa08xWTdQY1c4SzJMcGZRZ01iQWZnSjVlblFYNm84NS1ET1Fn?oc=5",
+    "resumo": "A Forbes relata que juíza federal baniu o uso de IA em sua sala de audiências após advogado recorrer à ferramenta para responder perguntas. Reforça a tendência de restrições judiciais ao uso de IA por advogados.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (forbes.com)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Tribunal Regional Federal",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Governanca e Regulacao",
+      "Devido Processo Legal"
+    ],
+    "confianca": 0.74,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Forbes",
+      "data_publicacao": "2026-12-02",
+      "dominio_veiculo": "forbes.com"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmipwfbvv95cuxpazzwqxvdtjdsu1dtq3nvcwdpww5owmzpytdhx3vduwm1qkxkwvjzyk1ymjr2azdqzujbvtnjztnubkp3rwq2vtlvqut4ehrovwlccjrsu1q4dfr2bzn2bgtace8wngtny2gzwtjpogzpowg0sxg5znpvvtr0tgpjdjg3n01smnczvdfbmkhmsefxewxadhdrmepsc1hlqkvbnefwbkzzrq",
+    "nome": "Federal Judge Updates AI Guidelines After Lawyer’s Courtroom Use",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazZWQXVDTjdSU1dTQ3NvcWdpWW5OWmZPYTdHX3VDUWM1QkxkWVJZYk1yMjR2azdQZUJBVTNjZTNUbkp3RWQ2VTlVQUt4eHROVWlCcjRsU1Q4dFR2bzN2bGtacE8wNGtNY2gzWTJpOGZPOWg0SXg5ZnpvVTR0TGpJdjg3N01sMnczVDFBMkhmSEFXeWxadHdrMEpSc1hlQkVBNEFWbkZzRQ?oc=5",
+    "resumo": "Juiz federal norte-americano atualizou diretrizes sobre uso de IA apos advogado utilizar a ferramenta em audiencia. O caso interessa a tribunais brasileiros que discutem regras de uso de IA generativa por advogados em sala de audiencia.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (news.bloomberglaw.com)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Devido Processo Legal",
+      "IA Generativa"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Bloomberg Law News",
+      "data_publicacao": "2026-12-02",
+      "dominio_veiculo": "news.bloomberglaw.com"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiukfvx3lxte52nfzlajlnnwrvlunfntjwwuvunkntawjzvzbwm1jfuljdveszx3rranzlx056rgnsawnfqxo4uk5jwedyb2lumwvmcgxqsxjvuue",
+    "nome": "O Conselho Nacional de Justiça (CNJ) disponibilizou a LuzIA para juízes leigos dos Juizados Especiais de todo o país. Desenvolvida pelo Tribunal de Justiça do E",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52NFZLajlnNWRvLUNfNTJWWUVUNkNtaWJZVzBWM1JfUlJDVEszX3RRanZLX056RGNSaWNFQXo4Uk5jWEdyb2lUMWVMcGxqSXJvUUE?oc=5",
+    "resumo": "O CNJ disponibilizou a ferramenta LuzIA, desenvolvida pelo TJES, a juízes leigos dos Juizados Especiais de todo o país. A solução usa IA generativa para auxiliar na revisão de minutas/sentenças.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (instagram.com)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca",
+      "Tribunal de Justica Estadual",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.85,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Instagram",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "instagram.com"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiuwfbvv95cuxnaljgzvkttlr5zupqwtjonknkymvazl85sho2dxnktfviudq0rwdvu1lxyi13qw01q1lfenbhm0tcrnyymvvmogi0dxp0meruc01mr21pnxzhtddhwlz5bljdn0ffmfniekdryxvrckewehrqbfe0ovmzutlhc3e5ahbuduzaoxowyndxm011r2dgdxetexg5ag9obk9istdytureevytb2jsmfewnhi3mvd1b0dqm2t4slzr",
+    "nome": "Em dois anos, IA generativa integra rotina de trabalho de 84% de magistrados consultados pelo CNJ",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalJGZVktTlR5ZUpQWTJoNkNkYmVaZl85SHo2dXNkTFViUDQ0RWdVU1lxYi13QW01Q1lFenBhM0tCRnYyMVVmOGI0dXp0MERUc01mR21pNXZHTDdhWlZ5blJDN0FFMFNiekdRYXVRckEweHRQbFE0OVMzUTlHc3E5aHBUdUZaOXowYndxM011R2dGdXEteXg5aG9obk9iSTdyTUREeVYtb2JSMFEwNHI3MVd1b0dQM2t4SlZr?oc=5",
+    "resumo": "Pesquisa do CNJ aponta que, em dois anos, a IA generativa passou a integrar a rotina de trabalho de 84% dos magistrados consultados. O dado indica difusão acelerada da tecnologia na atividade judicial.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "dominio institucional (cnj.jus.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Gestao Administrativa",
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Jurimetria e Estatistica",
+      "Resumo de Documentos"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Produtividade e Eficiencia",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.88,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Portal CNJ",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "cnj.jus.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmixwfbvv95cuxoclywwki0u3cyrktpexpywmrmnvper3joekf6mmu0ogo4qw5tm3zpze5fd3v2bg9srf9sdfrzskdylutpv1uzzxdvc0nsmmnootlfdmrxx1nxc04wql9jtelqrm0wsvjgafpprm11rw55r3blslbwuw15ykdlwc1en0dwwtitt0v4n1nfdlvmrkz2d2fvqk1cae5ormf3sehaqtv1y1n4dhvybgzybwx4vziwzxo3qnvkrjb6ogplyk44qtblzmxv0ghmaufvx3lxtfbiuzltujdqm19jbkx5qk1itexavfdqswnsqmfdshlbx3zcyvfgowfmrc1ub2hdc2dhtunlofjvnjv4sdnpsflfu2lycmjat0otluvsnwjnauhltutzvll4mdrfatv0bepvrvnsvms4wljwswzkuejay3jsoulmrlbzu1ducfg3d3zdddy4wge1udfmswltuw96egzfzwnxm0o2n2dbofrtm3bbawp1ejhcnnzbazkxcfloyl9nru11und1nennnl9zz2txua",
+    "nome": "Uso de IA pelo Judiciário saltou de 13,3% para 84% em dois anos, aponta CNJ",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOclYwWkI0U3cyRktPeXpYWmRMNVpER3JoekF6MmU0OGo4QW5TM3ZPZE5fd3V2bG9SRF9SdFRzSkdYLUtpV1UzZXdvc0NsMmNoOTlfdmRxX1Nxc04wQl9jTElQRm0wSVJGaFpPRm11RW55R3BlSlBWUW15YkdLWC1EN0dWWTItT0V4N1NfdlVMRkZ2d2FvQk1CaE5oRmF3SEhaQTV1Y1N4dHVYbGZYbWx4VzIwZXo3QnVKRjB6OGpLYk44QTBLZmxv0gHMAUFVX3lxTFBIUzltUjdQM19jbkx5Qk1iTExaVFdqSWNsQmFDSHlBX3ZCYVFGOWFMRC1Ub2hDc2dhTUNLOFJVNjV4SDNpSFlfU2lYcmJaT0otLUVsNWJNaUhLTUtZVll4MDRfaTV0bEpVRVNsVms4WlJWSWZKUEJaY3JsOUlMRlBZU1ducFg3d3ZDdDY4WGE1UDFMSWltUW96eGZfZWNXM0o2N2dBOFRtM3BBaWp1ejhCNnZBazkxcFlOYl9NRU11Und1NENnNl9ZZ2txUA?oc=5",
+    "resumo": "Levantamento do CNJ indica que o uso de IA no Judiciário passou de 13,3% para 84% dos órgãos em dois anos. O dado serve de referência sobre a velocidade de adoção de IA nos tribunais brasileiros.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (diariodopoder.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Jurimetria e Estatistica"
+    ],
+    "temas": [
+      "Produtividade e Eficiencia",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.78,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Diário do Poder",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "diariodopoder.com.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmitgfbvv95cuxntzblv09sszhycjhqbv84s2zsqknlnhfwwwrhdklosdf6meu4dhhpsmfcblvmbefonffvdtlvcmn6z3rjvhbmr01fcwf5a2tcvtcys204s2zwsw1tmxlor1fmv0t1ngqxotbgrvfiqnphzla0suzmewditdvpzgszsvptmeszt01gwwzselp0axbnmwthwthfm0lmzuxgv1lvcwity0pjcwm3mwjfwvpft05mvudfzw",
+    "nome": "CNJ amplia para todo o país uso de IA na revisão de minutas dos Juizados Especiais",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTzBLV09SSzhYcjhQbV84S2ZSQkNlNHFwWWRHdklOSDF6MEU4dHhpSmFCblVmbEFoNFFVdTlVcmN6Z3RjVHBMR01FcWF5a2tCVTcyS204S2ZWSW1tMXlOR1FmV0t1NGQxOTBGRVFiQnphZlA0SUZMeWdITDVPZGszSVptMEszT01GWWZselp0aXBnMWthWThfM0lMZUxGV1lVcWItY0pJcWM3MWJFWVpFT05MVUdfZw?oc=5",
+    "resumo": "O CNJ ampliou para todo o país o uso de inteligência artificial na revisão de minutas nos Juizados Especiais. A medida afeta diretamente a rotina de assessorias e juízes de primeiro grau.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (rotajuridica.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "Produtividade e Eficiencia",
+      "IA Generativa",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.8,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Rota Jurídica",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "rotajuridica.com.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiwwfbvv95cuxpdhrmyl9tn1r3aesty0toq0jky1vecxcyt1qwexvfvjlddvm0rwrjmjfem3btruzfnhfrt0vqbgjwnnmtsvvmvghns1ljwmj3vdrrwejidvbuswq5mhhaegrozu1sag40ae5qwk5qstfim0tgtgxtrepvbgl1budzoejaa09fa0h0yza4bde2sevycjfoy0tptzhwrzfuz1y1utc3y2flty1huhjpew9xejnbb1zonfdctnlbmhbqwjvudws",
+    "nome": "CNJ libera ferramenta de IA para agilizar decisões nos Juizados Especiais",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHRMYl9TN1R3aEstY0tOQ0JKY1VEcXcyT1QweXVfVjlDdVM0RWRJMjFEM3BtRUZfNHFRT0VqbGJWNnMtSVVmVGhnS1ljWmJ3VDRRWEJIdVBuSWQ5MHhaeGRoZU1saG40aE5qWk5qSTFiM0tGTGxTREpvbGl1bUdZOEJaa09fa0h0YzA4bDE2SEVycjFOY0tPTzhWRzFUZ1Y1UTc3Y2FLTy1hUHJpeW9xejNBb1ZONFdCTnlBMHBQWjVUdWs?oc=5",
+    "resumo": "A manchete afirma que o CNJ disponibilizou uma ferramenta de inteligência artificial para acelerar decisões nos Juizados Especiais. Interessa a quem atua no primeiro grau por indicar apoio automatizado à produção decisória em massa.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (pontonacurva.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Triagem e Distribuicao"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Classificacao e Triagem de Processos"
+    ],
+    "temas": [
+      "Produtividade e Eficiencia",
+      "Governanca e Regulacao",
+      "Acesso a Justica"
+    ],
+    "confianca": 0.63,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Ponto na Curva",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "pontonacurva.com.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmi0afbvv95cuxpag9zngneujuzq0pyuzvwu3dltmttdmfjnhpun0mwof8xbvpvetriytzmwhvfvefhahrlz2dualq4nlmynk84uvlbc05mvddlwusxmnltrjhrnxexnvz6mditt2lrqwnprmxmc21ytfbanu5lqjv4rhjvsdvqtuttcnjlndzjbeswci14qnqyxzj0x1frswllzfryb0xxqu93yujudhvndwj6m1htwlizoudfbmlpnzrome80dktlyjrkttd1vljpsxlyoxlldezq",
+    "nome": "Inteligência artificial ajuda STF a identificar processos que discutem questões semelhantes",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaG9zNGNEUjUzQ0pYUzVWU3dLTmtTdmFJNHpUN0MwOF8xbVpveTRiYTZMWHVfVEFHaHRLZ2dUalQ4NlMyNk84UVlBc05mVDdlWUsxMnlTRjhRNXExNVZ6MDItT2lRQWNPRmxmc21yTFBaNU5lQjV4RHJvSDVqTUtTcnJLNDZJbEswci14QnQyXzJ0X1FrSWlLZFRYb0xxQU93YUJudHVNdWJ6M1htWlIzOUdfbmlpNzRoME80dktlYjRkTTd1VlJPSXlYOXlldEZQ?oc=5",
+    "resumo": "Reportagem afirma que o STF usa inteligência artificial para identificar processos que discutem questões semelhantes. Interessa por indicar apoio automatizado ao agrupamento de casos repetitivos e à gestão de precedentes.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (ultimahoraonline.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Suprema Corte"
+    ],
+    "fases": [
+      "Triagem e Distribuicao",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Deteccao de Casos Repetitivos",
+      "Classificacao e Triagem de Processos"
+    ],
+    "temas": [
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Ultima Hora Online",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "ultimahoraonline.com.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmi2wfbvv95cuxqn1horwdbwu55zvzmudc1rw1edfz1rujwae5kuk0zbhngt2c1uu51cxhyzgytm3v5m0izzllfovqznllcnglqz2norhb4tmnjoxfisf9crvu0qvltb3dcwursyjd5mgphnmhkrgl5yjrgrgjcu2yyrxjha3hsbllua2g1zmpowwnmauw4tnnsaep6nlhqrmm0zjj2dxjmy1diumd6a0vxudb1ekltajjlc0dtukjsq0j5ekvawlfqmm1dlxdznfoyskvrdktvv2dyevvumkrmc3zrnlu",
+    "nome": "AI is changing the law profession. Are RI's courts ready? | Exclusive",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1hORWdBWU55ZVZMUDc1RW1EdFZ1RUJwaE5KUk0zbHNGT2c1UU51cXhyZGYtM3V5M0IzZllFOVQzNllCNGlQZ2NORHB4TmNjOXFiSF9CRVU0QVlTb3dCWURSYjd5MGpHNmhkRGl5YjRGRGJCU2YyRXJha3hSbllUa2g1ZmpOWWNMaUw4TnNsaEp6NlhqRmM0ZjJ2dXJmY1dIUmd6a0VXUDB1eklTajJlc0dtUkJsQ0J5ekVaWlFqMm1DLXdZNFoySkVrdktvV2dyeVVUMkRMc3ZRNlU?oc=5",
+    "resumo": "Reportagem examina como a IA transforma a advocacia e se os tribunais de Rhode Island (EUA) estão preparados. Serve de comparação internacional sobre preparo institucional do Judiciário.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (providencejournal.com)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Tribunal de Justica Estadual"
+    ],
+    "fases": [
+      "Gestao Administrativa",
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Capacitacao e Pessoas",
+      "IA Generativa"
+    ],
+    "confianca": 0.6,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "The Providence Journal",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "providencejournal.com"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiuwfbvv95cuxqamjytfj1cvjbqwrzvfvbaelcvgtlvvlrzvpwsjdmvnbfwwpmv3vxyi1ky3zzazdoefptze5yoge2zzrfaxg3t2xivw14rl9fyxhsy3nis2t3aupcnundqxdmcgmyblpibe1wzxhqdc0wsdhyymitclzxewm2uwnqt3vomdn6b2nrnmfqmfdqd2lyv3y0ovfkmgwtouvrsjfxugngqjhzn2zuq1nrywnkui1use9ir0duym1v",
+    "nome": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamJYTFJ1cVJBQWRZVFVBaElCVGtLVVlRZVpWSjdMVnBFWWpMV3VxYi1KY3ZZazdOeFptZE5yOGE2ZzRFaXg3T2xiVW14Rl9fYXhsY3NIS2t3aUpCNUNDQXdmcGMyblpibE1wZXhqdC0wSDhYYmItclZxeWM2UWNqT3VOMDN6b2NrNmFQMFdqd2lYV3Y0OVFkMGwtOUVRSjFxUGNGQjhzN2ZUQ1NRYWNkUi1USE9iR0duYm1v?oc=5",
+    "resumo": "Juiz federal nos EUA repreendeu advogado que teria dependido quase inteiramente de IA em tempo real durante a sessão. Matéria relevante para discussões sobre conduta profissional e uso de IA em audiências.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (techcrunch.com)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Tribunal Regional Federal",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Devido Processo Legal",
+      "Responsabilidade e Auditoria"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "TechCrunch",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "techcrunch.com"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmimafbvv95cuxoegrlb1reeexsn3fmslpxbllqc2s4wuzlckt2mxi2thg4bdfmwghorljynnrcc2dttje0rkpomwhozwpjntfudffpnnzgbzhsthgxruk2revnzw8yaulsm0doq3jsekr0te13sxe4dkhmsdfya1nmmufgdfcxqthoy0j0sergztnneuvgmgqzzxpuywl5z3hkqw",
+    "nome": "Federal judge bars lawyers from using AI to answer her questions live in court",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeGRLb1REeExSN3FMSlpxbllqc2s4WUZlckt2MXI2THg4bDFmWGhORlJyNnRCc2dtTjE0RkpOMWhOZWpjNTFUdFFPNnZGbzhSTHgxRUk2REVNZW8yaUlsM0doQ3JsekR0TE13SXE4dkhmSDFya1NMMUFGdFcxQThoY0J0SERGZTNNeUVGMGQzZXpUYWl5Z3hKQw?oc=5",
+    "resumo": "Juíza federal norte-americana proibiu advogados de usarem IA para responder suas perguntas ao vivo em audiência. Exemplo de regulação casuística do uso de IA em sala de audiência.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (runtimewire.com)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Tribunal Regional Federal",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Governanca e Regulacao",
+      "Devido Processo Legal"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "RuntimeWire",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "runtimewire.com"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmipwfbvv95cuxqufreve1wcs1nywo1nxvvlxm1b1u5bgzlb1brautwtnziy2lfejmtbmd6r004nhhlagjgs1hgnfe4efm3ejjfqjd5rk9nbxg3m3j2repdaxhklvdbtnjseemzvg9cb1m1m3y0evrwy2vuz2hvvtrht3fdd1ptujrenupnmhpjqu9qbxjwx0tinxlidwxbdzrgwxewuwdrwe16ywjknxu0sq",
+    "nome": "Federal judge says no to lawyers using chatbots in courtroom",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUFREVE1WcS1NYWo1NXVVLXM1b1U5bGZLb1BRaUtwTnZIY2lFejMtbmd6R004NHhLaGJGS1hGNFE4eFM3ejJfQjd5Rk9nbXg3M3J2REpDaXhkLVdBTnJseEMzVG9Cb1M1M3Y0eVRWY2VuZ2hVVTRhT3FDd1ptUjRENUpnMHpjQU9qbXJWX0tINXlidWxBdzRGWXEwUWdRWE16YWJKNXU0SQ?oc=5",
+    "resumo": "Segundo a ABA Journal, juiz federal proibiu o uso de chatbots por advogados durante audiencias. Serve de referencia comparada para a regulacao do uso de IA generativa em atos processuais.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (abajournal.com)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "IA Generativa",
+      "Devido Processo Legal"
+    ],
+    "confianca": 0.78,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "ABA Journal",
+      "data_publicacao": "2026-12-01",
+      "dominio_veiculo": "abajournal.com"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiugfbvv95cuxorndvx3njtldievhpdjnqatk1dw02veytbgxbr2v5nfc1q0ppdnhot3fwakfirgm4n3i0vknodkvonwtxc1rpawdisu5kmdixyxpguexyykxbcgyta2xdnlpbdtltselzz0rvdneylulqampeyxhzbfdqns1wmuthywv6tzg2umf4wgm2qmg4n2lbcmzztw82sjvbb2tqekrnqvhpytnub1doyljnwgdaevvezs1fdghscgc",
+    "nome": "Capacitação em Inteligência Artificial Aplicada à Atividade Judicial – Turma 8",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORndvX3NJTldIeVhPdjNQaTk1dW02VEYtbGxBR2V5NFc1Q0ppdnhoT3FWakFiRGM4N3I0VkNodkVoNWtXc1RpaWdISU5kMDIxYXpGUExYYkxBcGYta2xDNlpBdTltSElZZ0RVdnEyLUlQampEYXhZbFdQNS1wMUtHYWV6Tzg2UmF4WGM2Qmg4N2lBcmZzTW82SjVBb2tQekRNQVhPYTNub1doYlJnWGdaeVVEZS1FdGhScGc?oc=5",
+    "resumo": "O TJCE anuncia a oitava turma do curso de capacitação em Inteligência Artificial aplicada à atividade judicial. Interessa a servidores e magistrados pela formação institucional em IA.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "dominio institucional (tjce.jus.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal de Justica Estadual"
+    ],
+    "fases": [
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "Capacitacao e Pessoas",
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Tribunal de Justiça do Estado do Ceará",
+      "data_publicacao": "2026-11-30",
+      "dominio_veiculo": "tjce.jus.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmilafbvv95cuxpwehhnexovkpywet2cnd3de1nsghxaxpmvgn1axiwti1quw9lreddb1bvullhn3pndwnqz3hknjvwx1n3qxrsa2tbmmzmsvrjuwxlvtdptgp4m1b2tgszshrnoxbnztzas05ic0q2n296wgzhzm5qv1fiqtjxv3m5cxfuv0lxytdwzvnvcnh0dfvdnmh4",
+    "nome": "Conecta disponibiliza solução de IA para apoiar juizados especiais",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhHNExOVkpYWEt2cnd3dE1NSGhxaXpMVGN1aXIwTi1QUW9lREdDb1BvUllHN3pNdWNQZ3hkNjVwX1N3QXRsa2tBMmZmSVRJUWxlVTdpTGp4M1B2TGszSHRnOXBnZTZaS05ic0Q2N296WGZhZm5QV1FiQTJxV3M5cXFuV0lxYTdWZVNVcnh0dFVDNmh4?oc=5",
+    "resumo": "Segundo o Portal CNJ, a plataforma Conecta disponibilizou solução de inteligência artificial para apoiar os juizados especiais. A manchete não detalha funcionalidades, mas indica oferta nacional de ferramenta de IA a unidades de primeiro grau.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "dominio institucional (cnj.jus.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Triagem e Distribuicao"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Classificacao e Triagem de Processos"
+    ],
+    "temas": [
+      "Produtividade e Eficiencia",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.63,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Portal CNJ",
+      "data_publicacao": "2026-11-30",
+      "dominio_veiculo": "cnj.jus.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiqgfbvv95cuxomxf1zwtzsm4ydkdxcmk3wg1jvkvjzmgztl9nwddlq1a0t2pqenvkdlews19nzklvnve0u1npywlzazjyeje5mdhdqtjxawfza0txufbpa0stbjnqb1pfmnjsrwx1d09ku25otvjsae5aq0fnswtnedhuythzrdjondfyqv9xeee1s04wtm84ltlkltvusu42suvqdktmvveydnh4owvxwmphqq",
+    "nome": "US judge balks at lawyer using AI to answer questions in court",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5",
+    "resumo": "A Reuters informa que uma juíza norte-americana reagiu ao advogado que usou IA para responder perguntas durante audiência. O episódio alimenta o debate sobre limites do uso de IA generativa em tempo real em sala de audiência.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (reuters.com)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Tribunal Regional Federal",
+      "Primeiro Grau"
+    ],
+    "fases": [
+      "Julgamento",
+      "Instrucao Probatoria"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Devido Processo Legal",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Reuters",
+      "data_publicacao": "2026-11-30",
+      "dominio_veiculo": "reuters.com"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiuwfbvv95cuxqcke1u2c4odrydjfvmw1luddztmlgy2zsae8twtninkzwmlvlakzpv1fpejniukplqul1vzhkdjb3andlulzgulg0z0h1tho0yljumjdxetjvdwtcvlv0whhyvmtmqzfqeddya3vubkfxc0zmcghrtlpauu1zvtbfskvzq3lwdknzevhtx2drx0hrcddwelj3r2uxnhp6wlrfvtbpckltd0nfmxhxrjjqbxllzhjqymdmbhdv",
+    "nome": "Deepfakes in the courtroom are just the tip of the iceberg, judge warns",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckE1U2c4ODRYdjFvMW1LUDdZTmlGY2ZsaE8tWTNINkZWMlVLakZpV1FPejNIUkplQUl1VzhkdjB3andLUlZGUlg0Z0h1THo0YlJuMjdxeTJvdWtCVlV0WHhyVmtmQzFqeDdYa3VUbkFXc0ZmcGhRTlpaUU1zVTBFSkVzQ3lWdkNZeVhtX2drX0hrcDdWelJ3R2UxNHp6WlRfVTBPckltd0NFMXhxRjJqbXlLZHJQYmdmbHdv?oc=5",
+    "resumo": "Magistrado alerta que deepfakes apresentados como prova em juízo são apenas o início dos desafios trazidos pela IA ao processo. Interessa à avaliação de autenticidade probatória nos tribunais brasileiros.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (floridabar.org)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Primeiro Grau",
+      "Tribunal de Justica Estadual"
+    ],
+    "fases": [
+      "Instrucao Probatoria",
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Deteccao de Fraude ou Anomalia",
+      "Extracao de Dados de Documentos"
+    ],
+    "temas": [
+      "Devido Processo Legal",
+      "IA Generativa",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "The Florida Bar",
+      "data_publicacao": "2026-11-30",
+      "dominio_veiculo": "floridabar.org"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiywfbvv95cuxpogpimhjzmmtvwhliugp3ec12ovp3bllaofo4adrongrqr3jzu0k2dvhutevhemi2m2laafzrckfreg5mwwx6b0zamknmudvvm1pjawu4ne1km09bwuc3qunvvgf4b1cxz05kmzk3quj6bhhpzfj4zvj5amzxd205nzloq19ltldyv0wwcvqwakswmjf1qxr3mgz3s1jsdexiemnswgfsswzsreczu2h1nfhvb0g5ul8xmgznbgvqq0duewi1adzzsuptrq",
+    "nome": "Projeto Hannah é apresentado como boa prática do TJMT no 7º Encontro Nacional de Vice-Presidentes",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGpiMHJZMmtvWHlIUGp3eC12OVp3bllaOFo4aDRONGRqR3JzU0k2dVhUTEVHemI2M2laaFZRckFReG5mWWx6b0ZaMkNmUDVVM1pJaWU4NE1KM09BWUc3QUNVVGF4b1cxZ05kMzk3QUJ6bHhpZFJ4ZVJ5amZXd205NzlOQ19LTldYV0wwcVQwakswMjF1QXR3MGZ3S1JsdExiemNSWGFSSWZsREczU2h1NFhVb0g5Ul8xMGZNbGVQQ0dueWI1aDZzSUpTRQ?oc=5",
+    "resumo": "O TJMT apresentou o Projeto Hannah como boa prática no 7º Encontro Nacional de Vice-Presidentes. Hannah é solução de IA do tribunal voltada ao tratamento de recursos e processos.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "dominio institucional (tjmt.jus.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal de Justica Estadual"
+    ],
+    "fases": [
+      "Recursos e Precedentes",
+      "Triagem e Distribuicao"
+    ],
+    "aplicacoes": [
+      "Classificacao e Triagem de Processos",
+      "Deteccao de Casos Repetitivos"
+    ],
+    "temas": [
+      "Produtividade e Eficiencia"
+    ],
+    "confianca": 0.65,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Poder Judiciário do Estado de Mato Grosso",
+      "data_publicacao": "2026-11-27",
+      "dominio_veiculo": "tjmt.jus.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmi0afbvv95cuxoel82nvzxcurhctzjwhvmm19utf95dhatautloultamzlthb1oxfkczzrudfbr1bua1g2q1k2blf5eja2agwys1hsemv3bgfyd0nsyzbtykqzreitbvhqv2nzrk1ksnhkcxnuuw1rstdwmvmzwklmejnqzhrfs1v0ndy5cdc1ngrcugn3autsemznn1yxbtaymuytn2xrnzbsyzbrzffvd3ktmkninhvivlrimkhia3dhdmxlskxym2rbdvmxamk4oujrww5kru5c",
+    "nome": "Jurisprudência no chat: IA para advogados mostra a fonte",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOel82NVZXcURhcTZjWHVmM19uTF95dHAtaUtLOUlTamZlTHB1OXFkczZrUDFBR1Bua1g2Q1k2blF5ejA2aGwyS1hSemV3bGFYd0NsYzBtYkQzREItbVhQV2NzRk1KSnhkcXNuUW1rSTdWMVMzWklmejNqZHRFS1V0NDY5cDc1NGRCUGN3aUtSemZNN1YxbTAyMUYtN2xrNzBSYzBRZFFvd3ktMkNiNHVIVlRiMkhIa3dhdmxlSkxyM2RBdVMxamk4OUJrWW5KRU5C?oc=5",
+    "resumo": "Matéria trata de ferramentas de IA para advogados que indicam a fonte da jurisprudência citada. Tema conecta-se ao risco de citações falsas em peças processuais.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (terra.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal Superior"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "IA Generativa",
+      "Alucinacao e Erro",
+      "Transparencia e Explicabilidade"
+    ],
+    "confianca": 0.6,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Terra",
+      "data_publicacao": "2026-11-27",
+      "dominio_veiculo": "terra.com.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmilwjbvv95cuxpt2lsnwlbd2zja3n6nldlsthxruw2b2h2uw1lrvjaztrzbxk0zux3dje5u1boz3pfcghkslpktvziujvienzjzjb3b0twqwxjnfpht1dynkpzalbgz1ytemlic1fpbtrwatbiogcyy2xvaerzzk1uq0xiaksws3d4x3bfelrtnzl6vmnjb1fhnwnxoxnbevrcqlpqbmxhz2x6m2rrenladlbwdlr2u3hmctzqd1b6dmjfrw9kzxrqwuf2v1dybtn0rgxqrkl6qwwytnfysffzsxhhcg5la1ljazrjswt2cfljofzdne1bcnhjtnjbeklmnjrpulhhsu1yzzhltuxzmkvuzfzun1rjntneluxiatg",
+    "nome": "Seminário na Enfam debate regulação, ética e desafios do uso da inteligência artificial na magistratura - STJ",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPT2lsNWlBd2Zja3N6NldLSThxRUw2b2h2UW1lRVJaZTRZbXk0ZUx3djE5U1BoZ3pFcGhKSlpkTVZIUjVienZjZjB3b0twQWxjNFpHT1dyNkpZalBGZ1Ytemlic1FPbTRWaTBIOGcyY2xVaERzZk1UQ0xIakswS3d4X3BFelRtNzl6VmNJb1FHNWNXOXNBeVRCQlpqbmxhZ2x6M2RrenladlBwdlR2U3hMcTZQd1B6dmJfRW9KZXRQWUF2V1dybTN0RGxQRkl6QWwyTnFYSFFZSXhhcG5la1ljazRjSWt2cFljOFZDNE1BcnhjTnJBeklmNjRpUlhhSU1yZzhlTUxzMkVuZFZuN1RJNTNELUxiaTg?oc=5",
+    "resumo": "Seminário na Enfam, escola de formação de magistrados ligada ao STJ, discutiu regulação, ética e desafios do uso de IA na magistratura. Relevante por tratar de capacitação e balizas de governança para juízes brasileiros.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "dominio institucional (stj.jus.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal Superior",
+      "Conselho ou Orgao de Governanca"
+    ],
+    "fases": [
+      "Julgamento",
+      "Gestao Administrativa"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Capacitacao e Pessoas",
+      "Responsabilidade e Auditoria"
+    ],
+    "confianca": 0.85,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "STJ - Superior Tribunal de Justiça",
+      "data_publicacao": "2026-11-25",
+      "dominio_veiculo": "stj.jus.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiswfbvv95cuxpavpkqmpbtfoyr2czvkpwmkjbztbsug5ovdi1czdmstbbvwlnnufjn1fhrexstdlfatzbzndzt1nnofg4wwn0nhjpz002nxrzz3pwbxlfelpnbva1skkzn2lgaw0wluz2tmnyv2zvcefrquc4vhc4lwj0vepnmhljv3rxotjlswd0dxdwamjhslhlvkuyrkxrnxdmnwsxx1banehzykq4agxgswdyampydwcwna",
+    "nome": "Entenda como o TJBA atua para prevenir fraudes envolvendo inteligência artificial",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVpkQmpBTFoyR2czVkpwMkJBZTBsUG5oVDI1czdMSTBBVWlnNUFjN1FhRExsTDlfaTZBZndzT1NNOFg4WWN0NHJpZ002NXRZZ3pWbXlFelpNbVA1SkkzN2lGaW0wLUZ2TmNYV2ZvcEFRQUc4VHc4LWJ0VEpNMHljV3RxOTJLSWd0dXdwamJhSlhLVkUyRkxRNXdmNWsxX1BaNEhzYkQ4aGxGSWdyampYdWcwNA?oc=5",
+    "resumo": "O TJBA explica as medidas que adota para prevenir fraudes envolvendo inteligência artificial. Interessa à gestão de riscos e integridade documental nos tribunais.",
+    "verificacao": "fonte_primaria",
+    "verificacao_motivo": "dominio institucional (tjba.jus.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal de Justica Estadual"
+    ],
+    "fases": [
+      "Gestao Administrativa",
+      "Atendimento ao Cidadao"
+    ],
+    "aplicacoes": [
+      "Deteccao de Fraude ou Anomalia"
+    ],
+    "temas": [
+      "Responsabilidade e Auditoria",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.7,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Tribunal de Justiça do Estado da Bahia",
+      "data_publicacao": "2026-11-14",
+      "dominio_veiculo": "tjba.jus.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmiywfbvv95cuxowgzqtuvmwmvlrdhfelh0m0rdntv4ajatd2jmt3rjwnhyetryt1r3djvqm1v4zhh4dxcythezdjh3v0y0b194mgc0dkdmckh6clhurg5ln1nzcmwzrlmxamt4nvppogtqujfgu01nq2o1zfj1nujicnjzamfpsghzltreu1zkq2xywuw1alnxagyzwvvszjvrcwnjwgy4lvo4t3q4txhveun1ak5ka3jyttu1bvztclficwo1ri1eb0z1otroexnbtklkoa",
+    "nome": "STJ orienta advogados a consultar bases oficiais para evitar jurisprudências falsas geradas por IA",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWGZQTUVMWmVlRDhfelh0M0RDNTV4ajAtd2JmT3RJWnhyeTRyT1R3djVqM1V4ZHh4dXcyTHEzdjh3V0Y0b194MGc0dkdMckh6clhURG5LN1NzcmwzRlMxamt4NVpPOGtQUjFGU01nQ2o1ZFJ1NUJicnJZamFPSGhzLTREU1ZKQ2xYWUw1alNXaGYzWVVSZjVRcWNjWGY4LVo4T3Q4TXhveUN1ak5ka3JyTTU1bVZtclFicWo1Ri1Eb0Z1OTROeXNBTklkOA?oc=5",
+    "resumo": "O STJ orienta advogados a conferir bases oficiais para evitar citação de jurisprudência inexistente gerada por IA. Importa pela prevenção de alucinações em peças processuais.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (rotajuridica.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal Superior"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Alucinacao e Erro",
+      "IA Generativa",
+      "Governanca e Regulacao"
+    ],
+    "confianca": 0.82,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Rota Jurídica",
+      "data_publicacao": "2026-11-03",
+      "dominio_veiculo": "rotajuridica.com.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmipgfbvv95cuxnwdvkbutjvfdmtxa0nwlkyjgyalpvqudeewlit0nfanjxq1vsujrhlwtfndfmlvjjlwjgc2l3tgztcjlpahhys0s5skc5vuj5swmycfp0owjvt0gtmufwtuo0nvpheg5or1hrowvtaerkemlvcddneu5sdwpptjnyejjnehdtvkvoddhudgxdzjb1y0jmsknht2hhrenxnvj3uvpfqud3",
+    "nome": "IA na advocacia e a responsabilidade pelo conteúdo processual",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWDVkbUtjVFdMTXA0NWlKYjgyalpvQUdEeWliT0NfanJxQ1VSUjRhLWtFNDFMLVJJLWJGc2l3TGZtcjlPaHhyS0s5Skc5VUJ5SWMycFp0OWJvT0gtMUFWTUo0NVpHeG5oR1hROWVTaERkemlVcDdNeU5sdWpPTjNYejJNeHdTVkVOdDhUdGxDZjB1Y0JMSkNhT2hHRENXNVJ3UVpFQUd3?oc=5",
+    "resumo": "Artigo discute a responsabilidade do advogado pelo conteúdo de peças produzidas com apoio de IA. Relevante para a advocacia contenciosa e para o tratamento judicial de erros gerados por IA.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (migalhas.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal Superior"
+    ],
+    "fases": [
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Responsabilidade e Auditoria",
+      "IA Generativa",
+      "Alucinacao e Erro"
+    ],
+    "confianca": 0.65,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Migalhas",
+      "data_publicacao": "2026-11-03",
+      "dominio_veiculo": "migalhas.com.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmizgjbvv95cuxqdghnwmhysgfrtzvnv1yybxpjc3zxnxblwe5jvhlgvmnfwxrudlv1yu5kdeuxckdvd3ltvvg4b3c1di02bvbca3lfszz1cmy1tjlmafd6blvcrezwmjyxwg1lzgp6ehbvr1pyvwnkvkfmmephounqmmg5t0vxvy1pmfb6qjbaz21xodrobtjrnjfpnkpba2lav2nwb3bebi1qsxvibjn3dlnjsnfzrjexn3ziqklncg9untn3clj1qvzxc19azjhld2zjc0pscenvdvb0ewvis21watd2sezadkx3n25rqmg3wkg2x0x1d25aajftynhlwviwmecwdti2rmy0tmxsnnhpsfkzsdroyujnmmjxdxdidgzvt1vlte9ywmzkwhjycu8wbjhuluxybliyaliylw91ng0zz2rvquvuy1hyrnvwqwywbxvr",
+    "nome": "Amendments to Florida Rule of General Practice and Judicial Administration 2.515: A Welcome and Measured Antidote for the Demonstrated Risks of Generative Artif",
+    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQdGhNWmhYSGFrTzVNV1YybXpjc3ZXNXBlWE5jVHlGVmNfWXRUdlV1YU5KdEUxckdVd3ltVVg4b3c1di02bVBCa3lFSzZ1cmY1TjlMaFd6blVCREZWMjYxWG1lZGp6eHBvR1pyVWNKVkFMMEphOUNQMmg5T0VXVy1pMFB6QjBaZ21XODRobTJRNjFpNkpBa2laV2Nwb3BEbi1qSXVibjN3dlNJSnFZRjExN3ZiQklncG9UNTN3clJ1QVZXc19aZjhLd2ZJc0pscENVdVB0eWViS21waTd2SEZadkx3N25RQmg3Wkg2X0x1d25aajFTYnhLWVIwMEcwdTI2RmY0TmxSNnhPSFkzSDROYUJNMmJxdXdidGZvT1VLTE9YWmZkWHJYcU8wbjhuLUxYblIyalIyLW91NG0zZ2RVQUVUY1hYRnVWQWYwbXVR?oc=5",
+    "resumo": "Artigo analisa emendas à Regra 2.515 de administração judiciária da Flórida (EUA), que impõem deveres de verificação a peças produzidas com IA generativa. Serve de referência comparada para normas brasileiras sobre uso de IA em petições e decisões.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (floridabar.org)",
+    "paises": [
+      "Estados Unidos"
+    ],
+    "orgaos": [
+      "Conselho ou Orgao de Governanca",
+      "Tribunal de Justica Estadual"
+    ],
+    "fases": [
+      "Gestao Administrativa",
+      "Julgamento"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Alucinacao e Erro",
+      "IA Generativa",
+      "Responsabilidade e Auditoria"
+    ],
+    "confianca": 0.82,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "The Florida Bar",
+      "data_publicacao": "2026-10-30",
+      "dominio_veiculo": "floridabar.org"
+    },
+    "tipo": "noticia"
+  },
+  {
     "id": "news.google.com/rss/articles/cbmibkfvx3lxte9wbvmttzfvq0voyxnoymptvklede1yduzhujy3vtniejbmmedksgrkqlrhy2hzqm9ua3fywvjexzdzdzfkcgw1qmhpv1j4mutrwmixrxhkbwdvyupuy0jrmdbydwheqkrozktcvtzn",
     "nome": "TJSP promove capacitação para uso de ferramentas de inteligência artificial",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WbVMtTzFvQ0VOYXNoYmpTVklEdE1YdUZHUjY3VTNIejBMMEdKSGRKQlRhY2hZQm9Ua3FYWVJEXzdzdzFkcGw1QmhPV1J4MUtRWmIxRXhKbWdVYUpuY0JrMDBYdWhEQkROZktCVTZn?oc=5",
@@ -65,6 +883,43 @@
       "veiculo": "Terra",
       "data_publicacao": "2026-10-27",
       "dominio_veiculo": "terra.com.br"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmi7gfbvv95cuxquen0exc5wkoywvvetxbhetvirjzhvzn5ae1jdmvyndljaujxxzjgc0xjvvl4cwvhsu4ysxzstzuzbhnov21od0hruk5xwmfay0ezafzuugrsvvnlovzytvducuvwzmfox3vwlv9zewxudldtrjfaoey2elpnytnulwmwrnlhmwxoy0zmvjjfametnwrkttjxmwdvrevgcu16zu56lu4tyjjneedtdjr4qlrtnmtpbwo1rhvbx3fjszc1ahpss3n3sdfrc00xudb5vknrn3pnmfnjuvvfuufrcdk3ow03dxq1nuxhnkf3",
+    "nome": "STJ pune uso indevido de inteligência artificial em processos e estabelece limites para provas e decisões judiciais",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUEN0eXc5WkoyWVVETXBheTVIRjZHVzN5aE1jdmVYNDlJaUJxXzJGc0xjVVl4cWVHSU4ySXZsTzUzbHNoV21Od0hrUk5xWmFaY0EzaFZUUGRsVVNlOVZyTVducUVwZmFoX3VwLV9ZeWxUdldTRjFaOEY2elpnYTNULWMwRnlHMWxoY0ZMVjJfamEtNWRkTTJxMWdvREVGcU16ZU56LU4tYjJneEdTdjR4QlRTNmtpbWo1RHVBX3FJSzc1aHpsS3N3SDFrc00xUDB5VkNRN3pnMFNjUVVfUUFrcDk3OW03dXQ1NUxhNkF3?oc=5",
+    "resumo": "A manchete afirma que o STJ puniu uso indevido de IA em processos e fixou limites para provas e decisões judiciais. Interessa ao Judiciário por sinalizar balizas jurisprudenciais sobre uso de IA por partes e magistrados.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (jornalgrandebahia.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal Superior"
+    ],
+    "fases": [
+      "Julgamento",
+      "Instrucao Probatoria"
+    ],
+    "aplicacoes": [
+      "Minutas e Redacao de Decisoes",
+      "Pesquisa de Jurisprudencia"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Devido Processo Legal",
+      "Alucinacao e Erro",
+      "Responsabilidade e Auditoria"
+    ],
+    "confianca": 0.78,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Jornal Grande Bahia",
+      "data_publicacao": "2026-10-24",
+      "dominio_veiculo": "jornalgrandebahia.com.br"
     },
     "tipo": "noticia"
   },
@@ -136,6 +991,42 @@
       "veiculo": "JOTA Info",
       "data_publicacao": "2026-10-20",
       "dominio_veiculo": "jota.info"
+    },
+    "tipo": "noticia"
+  },
+  {
+    "id": "news.google.com/rss/articles/cbmizwfbvv95cuxpzmvbcxbeetfzqxe4x0f5cwczwezfmedxywuwqkizejjydexxyvvycxdanm5wc28xoulqzfhnamjjd3pcdxjccllxamfynnyzzfuzmdbvalp3ovr5d212ywj2r0h1bzk5exfndw9icu1ltzzyyth1vnlgwtbxntk5emlkwhzeqxoyttnyqtfpmw5kzxmytkdqmfq2v0liumxlelptzjmyvjkzohlsulyznw5obxhdmgdtmvphou9lr0qzs09jqwe4ewdpmhzuy3c",
+    "nome": "Quando a inteligência artificial vira questão de Justiça: as primeiras decisões do STJ sobre o uso de IA",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmVBcXBEeTFZQXE4X0F5cWczWEZFMEdXYWUwQkIzejJYdExXYVVycXdaNm5wc28xOUlQZFhNamJJd3pCdXJCcllxamFYNnYzZFUzMDBvalp3OVR5d212YWJ2R0h1bzk5eXFndW9icU1lTzZYYTh1VnlGWTBXNTk5emlkWHZEQXoyTTNyQTFPMW5kZXMyTkdqMFQ2V0liUmxlelptZjMyVjkzOHlSUlYzNW5obXhDMGdTMVpHOU9lR0QzS09jQWE4eWdpMHZUY3c?oc=5",
+    "resumo": "Texto analisa as primeiras decisões do STJ sobre uso de inteligência artificial em processos. Relevante por consolidar entendimento inicial do tribunal superior sobre o tema.",
+    "verificacao": "fonte_secundaria",
+    "verificacao_motivo": "dominio nao institucional (debatejuridico.com.br)",
+    "paises": [
+      "Brasil"
+    ],
+    "orgaos": [
+      "Tribunal Superior"
+    ],
+    "fases": [
+      "Julgamento",
+      "Recursos e Precedentes"
+    ],
+    "aplicacoes": [
+      "Pesquisa de Jurisprudencia",
+      "Minutas e Redacao de Decisoes"
+    ],
+    "temas": [
+      "Governanca e Regulacao",
+      "Devido Processo Legal",
+      "IA Generativa"
+    ],
+    "confianca": 0.75,
+    "classificado_por": "claude-opus-5",
+    "coletado_em": "2026-12-02",
+    "sinais": {
+      "veiculo": "Debate Jurídico",
+      "data_publicacao": "2026-10-19",
+      "dominio_veiculo": "debatejuridico.com.br"
     },
     "tipo": "noticia"
   },
